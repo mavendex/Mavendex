@@ -78,6 +78,60 @@ class ForgeToolsTest(unittest.TestCase):
         self.assertEqual(p.returncode, 1)
         self.assertFalse(json.loads(p.stdout)["ok"])
 
+    def test_janus_route(self) -> None:
+        p = run([PY, "tools/janus-route/janus_route.py", "fix a typo in README"])
+        self.assertEqual(p.returncode, 0)
+        self.assertEqual(json.loads(p.stdout)["route"], "cheap")
+
+    def test_dragon_ledger(self) -> None:
+        book = ROOT / ".forge" / "test-ledger.json"
+        if book.exists():
+            book.unlink()
+        p = run(
+            [PY, "tools/dragon-ledger/dragon_ledger.py", "--book", str(book), "init", "--budget", "2"]
+        )
+        self.assertEqual(p.returncode, 0)
+        p = run(
+            [
+                PY,
+                "tools/dragon-ledger/dragon_ledger.py",
+                "--book",
+                str(book),
+                "spend",
+                "--amount",
+                "2",
+                "--note",
+                "test",
+            ]
+        )
+        self.assertEqual(p.returncode, 1)
+        self.assertTrue(json.loads(p.stdout)["stopped"])
+
+    def test_styx_ferry(self) -> None:
+        p = run(
+            [
+                PY,
+                "tools/styx-ferry/styx_ferry.py",
+                "--text",
+                "api_key='supersecretvalue123'",
+                "--meta-only",
+            ]
+        )
+        self.assertEqual(p.returncode, 0)
+        self.assertGreaterEqual(json.loads(p.stdout)["redactions"], 1)
+
+    def test_icarus_ceiling_ok(self) -> None:
+        p = run(
+            [
+                PY,
+                "tools/icarus-ceiling/icarus_ceiling.py",
+                str(ROOT / "LICENSE"),
+                "--max-lines",
+                "500",
+            ]
+        )
+        self.assertEqual(p.returncode, 0)
+
 
 if __name__ == "__main__":
     unittest.main()

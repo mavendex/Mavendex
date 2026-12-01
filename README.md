@@ -52,11 +52,11 @@ Root `mcp.json` wires the forge tool relay (`tools/forge-mcp/server.py`).
 
 ## Counts
 
-Wave 5 forge size is on the order of **150+** catalogued artifacts. Exact counts:
+Wave 6 forge size is on the order of **200+** catalogued artifacts. Exact counts:
 
 ```bash
 python3 tools/catalog-oracle/catalog_oracle.py validate
 python3 tools/catalog-oracle/catalog_oracle.py list | python3 -c "import sys,json; from collections import Counter; print(Counter(a['kind'] for a in json.load(sys.stdin)))"
 ```
 
-Marketplace packs: `mavendex-forge`, `aegis-ward`, `mythotech-lab`, `brand-hall`.
+Marketplace packs: `mavendex-forge`, `aegis-ward`, `mythotech-lab`, `brand-hall`, `ops-oracle`.

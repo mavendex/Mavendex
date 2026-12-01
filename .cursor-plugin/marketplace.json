@@ -32,6 +32,12 @@
       "source": "plugins/brand-hall",
       "description": "Magickqal × Felon Luv brand hall: voice skills, dressing lint, concierge",
       "keywords": ["magickqal", "felon-luv", "brand", "dressing-kit"]
+    },
+    {
+      "name": "ops-oracle",
+      "source": "plugins/ops-oracle",
+      "description": "Ops oracle: Dragon Ledger, Janus Router, Icarus Ceiling, Styx Ferry",
+      "keywords": ["budget", "routing", "complexity", "redaction", "ops"]
     }
   ]
 }

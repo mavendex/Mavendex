@@ -22,6 +22,13 @@ TOOLS = {
     "wyrd_graph": [sys.executable, str(ROOT / "tools/wyrd-graph/wyrd_graph.py")],
     "world_tree": [sys.executable, str(ROOT / "tools/world-tree/world_tree.py")],
     "claim_concord": [sys.executable, str(ROOT / "tools/claim-concord/claim_concord.py")],
+    "janus_route": [sys.executable, str(ROOT / "tools/janus-route/janus_route.py")],
+    "dragon_ledger_status": [
+        sys.executable,
+        str(ROOT / "tools/dragon-ledger/dragon_ledger.py"),
+        "status",
+    ],
+    "styx_ferry": [sys.executable, str(ROOT / "tools/styx-ferry/styx_ferry.py"), "--text"],
 }
 
 
@@ -50,6 +57,10 @@ def run_tool(name: str, args: dict) -> dict:
         if args.get("depth") is not None:
             cmd.extend(["--depth", str(args["depth"])])
     if name == "claim_concord":
+        cmd.append(args.get("text", ""))
+    if name == "janus_route":
+        cmd.append(args.get("text", ""))
+    if name == "styx_ferry":
         cmd.append(args.get("text", ""))
     proc = subprocess.run(cmd, capture_output=True, text=True)
     try:

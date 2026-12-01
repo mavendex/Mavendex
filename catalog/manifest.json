@@ -1342,6 +1342,436 @@
       "mythic": "Concierge Of The Hall",
       "plain": "concierge-of-the-hall",
       "path": "agents/concierge-of-the-hall.md"
+    },
+    {
+      "id": "dragon-ledger",
+      "kind": "tool",
+      "mythic": "Dragon Ledger",
+      "plain": "Token/Cost Budget Tracker",
+      "path": "tools/dragon-ledger/dragon_ledger.py",
+      "lineage": "Dragon hoard \u00d7 budget controllers",
+      "essence": "Count every coin of attention; stop when the hoard gate slams."
+    },
+    {
+      "id": "janus-router",
+      "kind": "core",
+      "mythic": "Janus Router",
+      "plain": "Model/Tool Path Policy",
+      "path": "cores/janus-router/CORE.md",
+      "lineage": "Janus \u00d7 router policies",
+      "essence": "Two faces: cheap-fast and deep-careful\u2014choose deliberately."
+    },
+    {
+      "id": "glamour-diff",
+      "kind": "core",
+      "mythic": "Glamour Diff",
+      "plain": "Visual/DOM Regression Oracle",
+      "path": "cores/glamour-diff/CORE.md",
+      "lineage": "Glamour \u00d7 visual regression",
+      "essence": "See through glamours: what mortals see must match the spell."
+    },
+    {
+      "id": "hearth-tour",
+      "kind": "core",
+      "mythic": "Hearth Tour",
+      "plain": "Onboarding-as-Code",
+      "path": "cores/hearth-tour/CORE.md",
+      "lineage": "Hestia \u00d7 product tours",
+      "essence": "Warm the cold start: tours that are executable, not folklore."
+    },
+    {
+      "id": "mummy-archive",
+      "kind": "core",
+      "mythic": "Mummy Archive",
+      "plain": "Pinned Eval Fixture Vault",
+      "path": "cores/mummy-archive/CORE.md",
+      "lineage": "Mummy \u00d7 dataset versioning",
+      "essence": "Wrap eval fixtures so they cannot silently rot in the tomb."
+    },
+    {
+      "id": "shadow-twin",
+      "kind": "core",
+      "mythic": "Shadow Twin",
+      "plain": "Dark-Launch Comparator",
+      "path": "cores/shadow-twin/CORE.md",
+      "lineage": "Doppelg\u00e4nger \u00d7 dark launch",
+      "essence": "Run the twin in shadow; compare without harming the living."
+    },
+    {
+      "id": "babel-graph",
+      "kind": "tool",
+      "mythic": "Babel Graph",
+      "plain": "i18n Missing-Key Graph",
+      "path": "tools/babel-graph/babel_graph.py",
+      "lineage": "Babel \u00d7 i18n graph",
+      "essence": "Map every tongue; missing edges are silent exile."
+    },
+    {
+      "id": "coat-of-arms",
+      "kind": "tool",
+      "mythic": "Coat of Arms",
+      "plain": "CODEOWNERS Steward Check",
+      "path": "tools/coat-of-arms/coat_of_arms.py",
+      "lineage": "Heraldry \u00d7 CODEOWNERS",
+      "essence": "Every province needs a steward on its arms."
+    },
+    {
+      "id": "scale-polish",
+      "kind": "core",
+      "mythic": "Scale Polish",
+      "plain": "TLS/Config Hardening Polish",
+      "path": "cores/scale-polish/CORE.md",
+      "lineage": "Aegis scale \u00d7 config lint",
+      "essence": "Polish the scales: configs that shield, not glitter."
+    },
+    {
+      "id": "lethe-policy",
+      "kind": "core",
+      "mythic": "Lethe Policy",
+      "plain": "Retention/TTL as Code",
+      "path": "cores/lethe-policy/CORE.md",
+      "lineage": "River Lethe \u00d7 TTL policies",
+      "essence": "What must be forgotten is scheduled to drink the Lethe."
+    },
+    {
+      "id": "sibyl-rank",
+      "kind": "core",
+      "mythic": "Sibyl Rank",
+      "plain": "Ranking Quality Oracle",
+      "path": "cores/sibyl-rank/CORE.md",
+      "lineage": "Sibyl \u00d7 ranking evals",
+      "essence": "Ask the Sibyl whether relevance improved\u2014measure, don't vibe."
+    },
+    {
+      "id": "twin-tokens",
+      "kind": "core",
+      "mythic": "Twin Tokens",
+      "plain": "Cross-Surface Design Token Bridge",
+      "path": "cores/twin-tokens/CORE.md",
+      "lineage": "Castor & Pollux \u00d7 shared design tokens",
+      "essence": "Mobile and web twins drink from one token spring."
+    },
+    {
+      "id": "styx-ferry",
+      "kind": "tool",
+      "mythic": "Styx Ferry",
+      "plain": "Redaction Export Ferry",
+      "path": "tools/styx-ferry/styx_ferry.py",
+      "lineage": "Styx \u00d7 cross-env data ferry",
+      "essence": "Ferry data across environments only after the coin of redaction."
+    },
+    {
+      "id": "icarus-ceiling",
+      "kind": "tool",
+      "mythic": "Icarus Ceiling",
+      "plain": "File Complexity Ceiling",
+      "path": "tools/icarus-ceiling/icarus_ceiling.py",
+      "lineage": "Icarus \u00d7 complexity budgets",
+      "essence": "Fly under the ceiling; melted wings fail the build."
+    },
+    {
+      "id": "ariadne-thread",
+      "kind": "core",
+      "mythic": "Ariadne Thread",
+      "plain": "Runnable Escape Path",
+      "path": "cores/ariadne-thread/CORE.md",
+      "lineage": "Ariadne \u00d7 strangler/escape hatches",
+      "essence": "Always leave a thread out of the maze\u2014a runnable path home."
+    },
+    {
+      "id": "hydra-patch",
+      "kind": "core",
+      "mythic": "Hydra Patch",
+      "plain": "Sibling-Regression Patch Discipline",
+      "path": "cores/hydra-patch/CORE.md",
+      "lineage": "Hydra \u00d7 related-bug assertion",
+      "essence": "Cut one head; assert two sibling heads cannot regrow."
+    },
+    {
+      "id": "chimera-api",
+      "kind": "core",
+      "mythic": "Chimera API",
+      "plain": "Composition-without-Monsters",
+      "path": "cores/chimera-api/CORE.md",
+      "lineage": "Chimera \u00d7 API composition",
+      "essence": "Compose APIs carefully\u2014or birth a monster contract."
+    },
+    {
+      "id": "pegasus-deploy",
+      "kind": "core",
+      "mythic": "Pegasus Deploy",
+      "plain": "Ephemeral Preview Flight",
+      "path": "cores/pegasus-deploy/CORE.md",
+      "lineage": "Pegasus \u00d7 preview environments",
+      "essence": "Preview environments that truly fly\u2014and land without wreckage."
+    },
+    {
+      "id": "dragon-ledger-skill",
+      "kind": "skill",
+      "mythic": "Dragon Ledger Skill",
+      "plain": "dragon-ledger-skill",
+      "path": "skills/dragon-ledger-skill/SKILL.md",
+      "description": "Enforce attention/token budgets with hard stops. Use when exploration is sprawling or cost must be bounded."
+    },
+    {
+      "id": "janus-route",
+      "kind": "tool",
+      "mythic": "Janus Route",
+      "plain": "Cheap vs Deep Router",
+      "path": "tools/janus-route/janus_route.py",
+      "description": "Choose cheap-fast vs deep-careful routes deliberately. Use when deciding model/tool depth for a task."
+    },
+    {
+      "id": "glamour-check",
+      "kind": "skill",
+      "mythic": "Glamour Check",
+      "plain": "glamour-check",
+      "path": "skills/glamour-check/SKILL.md",
+      "description": "Check brand UI for visual/token drift against dressing-kit canon. Use when editing Magickqal/Felon Luv surfaces."
+    },
+    {
+      "id": "hearth-tour-skill",
+      "kind": "skill",
+      "mythic": "Hearth Tour Skill",
+      "plain": "hearth-tour-skill",
+      "path": "skills/hearth-tour-skill/SKILL.md",
+      "description": "Encode onboarding as runnable tour steps. Use when first-run paths change or cold starts confuse."
+    },
+    {
+      "id": "mummy-pin",
+      "kind": "skill",
+      "mythic": "Mummy Pin",
+      "plain": "mummy-pin",
+      "path": "skills/mummy-pin/SKILL.md",
+      "description": "Pin eval/golden fixtures and document intentional unwraps. Use when changing evals, goldens, or snapshot tests."
+    },
+    {
+      "id": "shadow-compare",
+      "kind": "skill",
+      "mythic": "Shadow Compare",
+      "plain": "shadow-compare",
+      "path": "skills/shadow-compare/SKILL.md",
+      "description": "Compare shadow/dark-launch outputs without prod side effects. Use when validating a twin implementation."
+    },
+    {
+      "id": "babel-edges",
+      "kind": "skill",
+      "mythic": "Babel Edges",
+      "plain": "babel-edges",
+      "path": "skills/babel-edges/SKILL.md",
+      "description": "Find missing i18n keys across locales. Use when adding strings or locales."
+    },
+    {
+      "id": "coat-steward",
+      "kind": "skill",
+      "mythic": "Coat Steward",
+      "plain": "coat-steward",
+      "path": "skills/coat-steward/SKILL.md",
+      "description": "Ensure touched paths have stewards/CODEOWNERS. Use when adding modules or reviewing ownership fog."
+    },
+    {
+      "id": "scale-polish-skill",
+      "kind": "skill",
+      "mythic": "Scale Polish Skill",
+      "plain": "scale-polish-skill",
+      "path": "skills/scale-polish-skill/SKILL.md",
+      "description": "Harden TLS/config surfaces with secure defaults\u2014defensive only. Use when reviewing server/TLS/config."
+    },
+    {
+      "id": "lethe-ttl",
+      "kind": "skill",
+      "mythic": "Lethe Ttl",
+      "plain": "lethe-ttl",
+      "path": "skills/lethe-ttl/SKILL.md",
+      "description": "Declare and enforce retention/TTL policies as code. Use when storing personal or secret-adjacent data."
+    },
+    {
+      "id": "sibyl-eval",
+      "kind": "skill",
+      "mythic": "Sibyl Eval",
+      "plain": "sibyl-eval",
+      "path": "skills/sibyl-eval/SKILL.md",
+      "description": "Hillclimb ranking/relevance with pinned eval sets. Use when changing search or recommendation ranking."
+    },
+    {
+      "id": "twin-token-sync",
+      "kind": "skill",
+      "mythic": "Twin Token Sync",
+      "plain": "twin-token-sync",
+      "path": "skills/twin-token-sync/SKILL.md",
+      "description": "Keep cross-platform design tokens synchronized. Use when mobile/web brand tokens diverge."
+    },
+    {
+      "id": "styx-ferry-skill",
+      "kind": "skill",
+      "mythic": "Styx Ferry Skill",
+      "plain": "styx-ferry-skill",
+      "path": "skills/styx-ferry-skill/SKILL.md",
+      "description": "Redact and ferry data across environments safely. Use when exporting samples or seeding non-prod."
+    },
+    {
+      "id": "icarus-budget",
+      "kind": "skill",
+      "mythic": "Icarus Budget",
+      "plain": "icarus-budget",
+      "path": "skills/icarus-budget/SKILL.md",
+      "description": "Apply complexity/size ceilings and split when wings melt. Use when files/functions grow past budgets."
+    },
+    {
+      "id": "ariadne-escape",
+      "kind": "skill",
+      "mythic": "Ariadne Escape",
+      "plain": "ariadne-escape",
+      "path": "skills/ariadne-escape/SKILL.md",
+      "description": "Require a runnable escape/revert path for experiments. Use before risky refactors or migrations."
+    },
+    {
+      "id": "hydra-siblings",
+      "kind": "skill",
+      "mythic": "Hydra Siblings",
+      "plain": "hydra-siblings",
+      "path": "skills/hydra-siblings/SKILL.md",
+      "description": "Fix one bug and assert sibling variants cannot regrow. Use when patching recurring defect classes."
+    },
+    {
+      "id": "chimera-facade",
+      "kind": "skill",
+      "mythic": "Chimera Facade",
+      "plain": "chimera-facade",
+      "path": "skills/chimera-facade/SKILL.md",
+      "description": "Compose APIs behind clear facades without monster contracts. Use when aggregating multiple backends."
+    },
+    {
+      "id": "pegasus-preview",
+      "kind": "skill",
+      "mythic": "Pegasus Preview",
+      "plain": "pegasus-preview",
+      "path": "skills/pegasus-preview/SKILL.md",
+      "description": "Stand up and tear down ephemeral previews cleanly. Use when sharing draft deploys."
+    },
+    {
+      "id": "hoard-gate",
+      "kind": "addon",
+      "mythic": "Hoard Gate",
+      "plain": "Hard Budget Gate",
+      "path": "addons/hoard-gate/ADDON.md",
+      "parent_cores": [
+        "dragon-ledger",
+        "candle-budget"
+      ],
+      "essence": "Slam the gate when the dragon's coins are spent."
+    },
+    {
+      "id": "janus-coin",
+      "kind": "addon",
+      "mythic": "Janus Coin",
+      "plain": "Route Decision Coin",
+      "path": "addons/janus-coin/ADDON.md",
+      "parent_cores": [
+        "janus-router",
+        "quintessence-engine"
+      ],
+      "essence": "Flip the coin with policy, not impulse\u2014then stick the face."
+    },
+    {
+      "id": "glamour-veil",
+      "kind": "addon",
+      "mythic": "Glamour Veil",
+      "plain": "Brand Surface Veil Check",
+      "path": "addons/glamour-veil/ADDON.md",
+      "parent_cores": [
+        "glamour-diff",
+        "twin-tokens"
+      ],
+      "essence": "Lift the veil: tokens and hierarchy still match the hall."
+    },
+    {
+      "id": "mummy-wrap",
+      "kind": "addon",
+      "mythic": "Mummy Wrap",
+      "plain": "Fixture Hash Wrap",
+      "path": "addons/mummy-wrap/ADDON.md",
+      "parent_cores": [
+        "mummy-archive",
+        "ouroboros-refiner"
+      ],
+      "essence": "Wrap goldens with hashes so rot cannot hide."
+    },
+    {
+      "id": "shadow-glass",
+      "kind": "addon",
+      "mythic": "Shadow Glass",
+      "plain": "Observe-Only Twin Glass",
+      "path": "addons/shadow-glass/ADDON.md",
+      "parent_cores": [
+        "shadow-twin",
+        "scrying-mirror"
+      ],
+      "essence": "Watch the twin through glass; do not let it touch the living stores."
+    },
+    {
+      "id": "ferry-coin",
+      "kind": "addon",
+      "mythic": "Ferry Coin",
+      "plain": "Redaction Coin for Styx",
+      "path": "addons/ferry-coin/ADDON.md",
+      "parent_cores": [
+        "styx-ferry",
+        "obsidian-vault"
+      ],
+      "essence": "Pay the redaction coin before the ferry leaves the shore."
+    },
+    {
+      "id": "wax-budget",
+      "kind": "addon",
+      "mythic": "Wax Budget",
+      "plain": "Icarus Size/Complexity Wax",
+      "path": "addons/wax-budget/ADDON.md",
+      "parent_cores": [
+        "icarus-ceiling",
+        "quintessence-engine"
+      ],
+      "essence": "Measure wax (size/complexity); split before the sun."
+    },
+    {
+      "id": "thread-spool",
+      "kind": "addon",
+      "mythic": "Thread Spool",
+      "plain": "Escape-Path Spool",
+      "path": "addons/thread-spool/ADDON.md",
+      "parent_cores": [
+        "ariadne-thread",
+        "prometheus-kernel"
+      ],
+      "essence": "Spool the escape thread beside every maze experiment."
+    },
+    {
+      "id": "dragon-budget",
+      "kind": "command",
+      "mythic": "Dragon Budget",
+      "plain": "dragon-budget",
+      "path": "commands/dragon-budget.md"
+    },
+    {
+      "id": "janus",
+      "kind": "command",
+      "mythic": "Janus",
+      "plain": "janus",
+      "path": "commands/janus.md"
+    },
+    {
+      "id": "ops-oracle",
+      "kind": "plugin",
+      "mythic": "Ops Oracle",
+      "plain": "Budget/route/complexity/redaction ops pack",
+      "path": "plugins/ops-oracle"
+    },
+    {
+      "id": "oracle-of-ops",
+      "kind": "agent",
+      "mythic": "Oracle Of Ops",
+      "plain": "oracle-of-ops",
+      "path": "agents/oracle-of-ops.md"
     }
   ]
 }

@@ -24,6 +24,12 @@ TOOLS = [
     ("world-tree", "World Tree", "Multi-Repo Root Mapper", "tools/world-tree/world_tree.py"),
     ("token-lint", "Token Lint", "Dressing-Kit Hex Linter", "tools/token-lint/token_lint.py"),
     ("claim-concord", "Claim Concord", "PR Claim↔Proof Checker", "tools/claim-concord/claim_concord.py"),
+    ("dragon-ledger", "Dragon Ledger", "Token/Cost Budget Tracker", "tools/dragon-ledger/dragon_ledger.py"),
+    ("janus-route", "Janus Route", "Cheap vs Deep Router", "tools/janus-route/janus_route.py"),
+    ("icarus-ceiling", "Icarus Ceiling", "File Complexity Ceiling", "tools/icarus-ceiling/icarus_ceiling.py"),
+    ("babel-graph", "Babel Graph", "i18n Missing-Key Graph", "tools/babel-graph/babel_graph.py"),
+    ("coat-of-arms", "Coat of Arms", "CODEOWNERS Steward Check", "tools/coat-of-arms/coat_of_arms.py"),
+    ("styx-ferry", "Styx Ferry", "Redaction Export Ferry", "tools/styx-ferry/styx_ferry.py"),
 ]
 
 PLUGINS = [
@@ -31,16 +37,19 @@ PLUGINS = [
     ("aegis-ward", "plugins/aegis-ward", "Defensive-only warden pack"),
     ("mythotech-lab", "plugins/mythotech-lab", "Invention lab pack"),
     ("brand-hall", "plugins/brand-hall", "Magickqal × Felon Luv brand hall pack"),
+    ("ops-oracle", "plugins/ops-oracle", "Budget/route/complexity/redaction ops pack"),
 ]
 
 
 def upsert(man: dict, entry: dict) -> None:
+    """Upsert by id. Ids must be unique across all kinds (plugin≠agent)."""
     arts = man["artifacts"]
     for i, a in enumerate(arts):
         if a.get("id") == entry["id"]:
             arts[i] = {**a, **entry}
             return
     arts.append(entry)
+
 
 
 def main() -> None:

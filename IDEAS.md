@@ -2,44 +2,41 @@
 
 Unbuilt or half-dreamed inventions. Agents: pick one, implement, catalog, validate.
 
-## Implemented (waves 1–5) — do not re-seed blindly
+## Implemented (waves 1–6)
 
-Memory Amphora · Ley Bundle · Delphi Binder · Cassandra Bus · Gordian Scalpel · Elder CRDT · Hunger Brake · Muse Lint · Flag Necropolis · HLC Sundial · Phoenix Migrate · Themis Gate · Argus OTEL · Twin Seal · Sphinx Gate · Penelope Loom · World Tree Map · Astral Diff · Chalice of Quorum · Iron Rose · Moonphase Deploy · Tesseract README · Wyrd Graph · Echolalia Guard · Palimpsest Patch · Hearth Protocol · Riddle Tests · Mercurial Capstone · Velvet Rope · Ghost Fixture · Candelabra Profiler · Hermetic CI · Magickqal Concierge · Felon Luv Pulse · Dressing Kit Lint · Corp Herald · Mimir Well · Raven Courier · Valkyrie Triage · Runescript IR · Aether Bus · Packet Roundtrip · Scriptorium CI · Stone Image · Taint Salt
+Waves 1–5 plus mist-clearing wave 6: Dragon Ledger · Janus Router · Glamour Diff · Hearth Tour · Mummy Archive · Shadow Twin · Babel Graph · Coat of Arms · Scale Polish · Lethe Policy · Sibyl Rank · Twin Tokens · Styx Ferry · Icarus Ceiling · Ariadne Thread · Hydra Patch · Chimera API · Pegasus Deploy · ops-oracle plugin
 
 ## Still in the mist
 
 | Friction | Ancient | Future | Working title |
 |----------|---------|--------|---------------|
-| Spec ↔ UI drift | Glamour | Visual regression | Glamour Diff |
-| Onboarding cold start | Hestia | Product tours as code | Hearth Tour |
-| Cost/token blowups | Dragon hoard | Budget controllers | Dragon Ledger |
-| Model routing confusion | Two-faced Janus | Router policies | Janus Router |
-| Eval dataset rot | Mummy | Dataset versioning | Mummy Archive |
-| Shadow traffic risk | Doppelgänger | Dark launch | Shadow Twin |
-| Localization debt | Babel | i18n graph | Babel Graph |
-| Feature ownership fog | Heraldry | CODEOWNERS living map | Coat of Arms |
-| SSL/TLS misconfig | Aegis scale | Config lint | Scale Polish |
-| Data retention fog | River Lethe | TTL policies | Lethe Policy |
-| Search relevance thrash | Sibyl | Ranking evals | Sibyl Rank |
-| Mobile/web parity | Castor & Pollux | Shared design tokens | Twin Tokens |
+| License compliance fog | Codex Hammurabi | SBOM/license gates | Hammurabi SBOM |
+| Chaos in prod-like envs | Loki | Controlled fault injection | Loki Fault (safe envs) |
+| Prompt/version drift | Palimpsest v2 | Prompt registries | Prompt Reliquary |
+| Multi-cloud identity mash | Proteus | Workload identity map | Proteus Identity |
+| GraphQL sprawl | Hydra schema | Schema lint/budgets | Schema Hydra |
+| Cache invalidation lies | Maya | Explicit purge rites | Maya Cache |
+| Feature store skew | Anansi | Training/serving skew checks | Anansi Skew |
+| Consent/UX dark patterns | Ma'at | Consent lint | Maat Consent |
+| Binary artifact provenance | Seal of Solomon | Sigstore-style attest | Solomon Seal |
+| Nested agent recursion | Ouroboros depth | Recursion depth caps | Depth Brake |
 
 ## Wilder collisions (unbuilt)
 
-- **Glamour Diff** — screenshot/DOM oracle for brand surfaces.
-- **Dragon Ledger** — token/cost budgets with hard stops.
-- **Janus Router** — policy for which model/tool path to take.
-- **Mummy Archive** — pin eval fixtures so they cannot silently rot.
-- **Shadow Twin** — dark-launch comparisons without prod harm.
-- **Babel Graph** — missing translation edge detector.
-- **Coat of Arms** — ownership map that fails PRs without stewards.
-- **Lethe Policy** — retention/TTL as code.
-- **Sibyl Rank** — ranking quality hillclimb loops.
-- **Styx Ferry** — safe data export/redaction boat across environments.
-- **Icarus Ceiling** — complexity budgets; fail when wings melt (cyclomatic/file size).
-- **Ariadne Thread** — always leave a runnable path out of the maze.
-- **Hydra Patch** — fix one bug, assert two sibling heads cannot regrow.
-- **Chimera API** — compose APIs without creating monster contracts.
-- **Pegasus Deploy** — instant preview environments that truly fly (and land).
+- **Hammurabi SBOM** — license/policy gates as law tablets.
+- **Loki Fault** — controlled faults in non-prod only.
+- **Prompt Reliquary** — versioned prompts with relics (hashes).
+- **Proteus Identity** — workload identity across clouds.
+- **Maya Cache** — purge rites that cannot lie.
+- **Anansi Skew** — training/serving feature skew detector.
+- **Maat Consent** — consent and dark-pattern lint for UX.
+- **Solomon Seal** — artifact attestation before ship.
+- **Depth Brake** — nested-agent recursion governor.
+- **Nexus Loom** — cross-plugin skill dependency graph.
+- **Echo Chamber** — detect agents agreeing without evidence.
+- **Glass Observatory** — read-only prod inspection playbooks.
+- **Seed Vault** — reproducible RNG/seeds for evals.
+- **Karma Ledger** — reliability score from incident history.
 
 ## How to pull from the reservoir
 
