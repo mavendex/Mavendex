@@ -26,6 +26,12 @@
       "source": "plugins/mythotech-lab",
       "description": "Invention lab: collider skill, invent command, sigil workflows",
       "keywords": ["invention", "naming", "brainstorm"]
+    },
+    {
+      "name": "brand-hall",
+      "source": "plugins/brand-hall",
+      "description": "Magickqal × Felon Luv brand hall: voice skills, dressing lint, concierge",
+      "keywords": ["magickqal", "felon-luv", "brand", "dressing-kit"]
     }
   ]
 }

@@ -46,6 +46,38 @@ class ForgeToolsTest(unittest.TestCase):
         p = run([PY, "tools/aegis-scan/aegis_scan.py", "--text", "hello hall"])
         self.assertEqual(p.returncode, 0)
 
+    def test_wyrd_graph(self) -> None:
+        p = run([PY, "tools/wyrd-graph/wyrd_graph.py", "- missing auth\n- empty input\n- clock skew"])
+        self.assertEqual(p.returncode, 0, p.stderr)
+        data = json.loads(p.stdout)
+        self.assertGreaterEqual(len(data["nodes"]), 3)
+
+    def test_amphora_seal(self) -> None:
+        p = run(
+            [
+                PY,
+                "tools/amphora-seal/amphora_seal.py",
+                "--goal",
+                "forge wave",
+                "--done",
+                "catalog",
+                "--next",
+                "push",
+            ]
+        )
+        self.assertEqual(p.returncode, 0)
+        self.assertEqual(json.loads(p.stdout)["goal"], "forge wave")
+
+    def test_world_tree(self) -> None:
+        p = run([PY, "tools/world-tree/world_tree.py", str(ROOT), "--depth", "0"])
+        self.assertEqual(p.returncode, 0)
+        self.assertIn("roots", json.loads(p.stdout))
+
+    def test_claim_concord_unproven(self) -> None:
+        p = run([PY, "tools/claim-concord/claim_concord.py", "Implemented a forge"])
+        self.assertEqual(p.returncode, 1)
+        self.assertFalse(json.loads(p.stdout)["ok"])
+
 
 if __name__ == "__main__":
     unittest.main()

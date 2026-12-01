@@ -19,12 +19,18 @@ TOOLS = [
     ("mirror-diff", "Mirror Diff", "Expectation Delta Reporter", "tools/mirror-diff/mirror_diff.py"),
     ("golem-seed", "Golem Seed", "Minimal Artifact Seeder", "tools/golem-seed/golem_seed.py"),
     ("forge-mcp", "Forge MCP Relay", "Stdio Tool Relay Server", "tools/forge-mcp/server.py"),
+    ("wyrd-graph", "Wyrd Graph", "Pre-mortem Failure Graph", "tools/wyrd-graph/wyrd_graph.py"),
+    ("amphora-seal", "Amphora Seal", "Memory Amphora Sealer", "tools/amphora-seal/amphora_seal.py"),
+    ("world-tree", "World Tree", "Multi-Repo Root Mapper", "tools/world-tree/world_tree.py"),
+    ("token-lint", "Token Lint", "Dressing-Kit Hex Linter", "tools/token-lint/token_lint.py"),
+    ("claim-concord", "Claim Concord", "PR Claim↔Proof Checker", "tools/claim-concord/claim_concord.py"),
 ]
 
 PLUGINS = [
     ("mavendex-forge", "plugins/mavendex-forge", "Full forge plugin pack"),
     ("aegis-ward", "plugins/aegis-ward", "Defensive-only warden pack"),
     ("mythotech-lab", "plugins/mythotech-lab", "Invention lab pack"),
+    ("brand-hall", "plugins/brand-hall", "Magickqal × Felon Luv brand hall pack"),
 ]
 
 

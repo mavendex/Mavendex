@@ -19,6 +19,9 @@ TOOLS = {
     "sigil_forge": [sys.executable, str(ROOT / "tools/sigil-forge/sigil_forge.py")],
     "essence_still": [sys.executable, str(ROOT / "tools/essence-still/essence_still.py")],
     "aegis_scan_text": [sys.executable, str(ROOT / "tools/aegis-scan/aegis_scan.py"), "--text"],
+    "wyrd_graph": [sys.executable, str(ROOT / "tools/wyrd-graph/wyrd_graph.py")],
+    "world_tree": [sys.executable, str(ROOT / "tools/world-tree/world_tree.py")],
+    "claim_concord": [sys.executable, str(ROOT / "tools/claim-concord/claim_concord.py")],
 }
 
 
@@ -38,6 +41,15 @@ def run_tool(name: str, args: dict) -> dict:
     if name == "essence_still":
         cmd.append(args.get("text", ""))
     if name == "aegis_scan_text":
+        cmd.append(args.get("text", ""))
+    if name == "wyrd_graph":
+        cmd.append(args.get("text", ""))
+    if name == "world_tree":
+        if args.get("workspace"):
+            cmd.append(args["workspace"])
+        if args.get("depth") is not None:
+            cmd.extend(["--depth", str(args["depth"])])
+    if name == "claim_concord":
         cmd.append(args.get("text", ""))
     proc = subprocess.run(cmd, capture_output=True, text=True)
     try:
