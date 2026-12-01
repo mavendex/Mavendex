@@ -1,0 +1,43 @@
+{
+  "name": "mavendex-marketplace",
+  "owner": {
+    "name": "Maven Dex Corps",
+    "email": "mavendex@gmail.com"
+  },
+  "metadata": {
+    "description": "Maven Dex Corps AI Forge marketplace — full forge, aegis warden, and mythotech lab packs",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "mavendex-forge",
+      "source": ".",
+      "description": "Full AI Forge: skills, rules, agents, commands, and forge MCP tools",
+      "keywords": ["forge", "skills", "mythotech"]
+    },
+    {
+      "name": "aegis-ward",
+      "source": "plugins/aegis-ward",
+      "description": "Defensive-only warden pack: Aegis rules and hardening skills",
+      "keywords": ["security", "defensive", "aegis"]
+    },
+    {
+      "name": "mythotech-lab",
+      "source": "plugins/mythotech-lab",
+      "description": "Invention lab: collider skill, invent command, sigil workflows",
+      "keywords": ["invention", "naming", "brainstorm"]
+    },
+    {
+      "name": "brand-hall",
+      "source": "plugins/brand-hall",
+      "description": "Magickqal × Felon Luv brand hall: voice skills, dressing lint, concierge",
+      "keywords": ["magickqal", "felon-luv", "brand", "dressing-kit"]
+    },
+    {
+      "name": "ops-oracle",
+      "source": "plugins/ops-oracle",
+      "description": "Ops oracle: Dragon Ledger, Janus Router, Icarus Ceiling, Styx Ferry",
+      "keywords": ["budget", "routing", "complexity", "redaction", "ops"]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "ops-oracle",
+  "version": "0.1.0",
+  "description": "Ops oracle pack — Dragon Ledger, Janus Router, Icarus Ceiling, Styx Ferry skills.",
+  "author": {"name": "Maven Dex Corps"},
+  "keywords": ["budget", "routing", "complexity", "redaction", "ops"],
+  "license": "MIT"
+}

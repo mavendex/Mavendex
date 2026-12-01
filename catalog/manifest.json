@@ -1,0 +1,1777 @@
+{
+  "forge": "mavendex-ai-forge",
+  "org": "Maven Dex Corps",
+  "version": "0.1.0",
+  "canon": "FORGE.md",
+  "artifacts": [
+    {
+      "id": "hermetic-compiler",
+      "kind": "core",
+      "mythic": "Hermetic Compiler",
+      "plain": "Intent\u2194Implementation Translator",
+      "path": "cores/hermetic-compiler/CORE.md",
+      "lineage": "Emerald Tablet \u00d7 IR lowering",
+      "essence": "As above (intent), so below (code). Compile human desire into minimal diffs and verify the round-trip."
+    },
+    {
+      "id": "chronos-loom",
+      "kind": "core",
+      "mythic": "Chronos Loom",
+      "plain": "Causal Temporal Reasoner",
+      "path": "cores/chronos-loom/CORE.md",
+      "lineage": "Fates' thread \u00d7 event sourcing",
+      "essence": "Weave cause\u2192effect timelines so agents stop thrashing on symptoms."
+    },
+    {
+      "id": "akashic-index",
+      "kind": "core",
+      "mythic": "Akashic Index",
+      "plain": "Agent Memory Cartography",
+      "path": "cores/akashic-index/CORE.md",
+      "lineage": "Akasha \u00d7 vector retrieval",
+      "essence": "Map what is known, where it lives, and what must be re-read before acting."
+    },
+    {
+      "id": "quintessence-engine",
+      "kind": "core",
+      "mythic": "Quintessence Engine",
+      "plain": "Signal Essence Extractor",
+      "path": "cores/quintessence-engine/CORE.md",
+      "lineage": "Alchemical quinta essentia \u00d7 lossy compression",
+      "essence": "Distill noisy briefs into the one constraint that must not be broken."
+    },
+    {
+      "id": "ouroboros-refiner",
+      "kind": "core",
+      "mythic": "Ouroboros Refiner",
+      "plain": "Self-Improving Feedback Loop",
+      "path": "cores/ouroboros-refiner/CORE.md",
+      "lineage": "Ouroboros \u00d7 hillclimbing evals",
+      "essence": "Eat your own output: measure, change one lever, remeasure, lock wins."
+    },
+    {
+      "id": "aegis-lattice",
+      "kind": "core",
+      "mythic": "Aegis Lattice",
+      "plain": "Defensive Hardening Lattice",
+      "path": "cores/aegis-lattice/CORE.md",
+      "lineage": "Athena's aegis \u00d7 secure-by-default design",
+      "essence": "Shield systems with validation, least privilege, and safe defaults. Never craft attacks."
+    },
+    {
+      "id": "leyline-router",
+      "kind": "core",
+      "mythic": "Leyline Router",
+      "plain": "Dependency & Attention Router",
+      "path": "cores/leyline-router/CORE.md",
+      "lineage": "Earth leylines \u00d7 graph routing",
+      "essence": "Route work along existing dependency and attention paths before cutting new tunnels."
+    },
+    {
+      "id": "scrying-mirror",
+      "kind": "core",
+      "mythic": "Scrying Mirror",
+      "plain": "Desire-Aware Debugger",
+      "path": "cores/scrying-mirror/CORE.md",
+      "lineage": "Scrying glass \u00d7 differential debugging",
+      "essence": "Show what is, what was asked, and what is actually desired\u2014side by side."
+    },
+    {
+      "id": "prometheus-kernel",
+      "kind": "core",
+      "mythic": "Prometheus Kernel",
+      "plain": "Bootstrap & Scaffold Kernel",
+      "path": "cores/prometheus-kernel/CORE.md",
+      "lineage": "Stolen fire \u00d7 project generators",
+      "essence": "Kindle runnable skeletons fast\u2014enough fire to see, not a wildfire."
+    },
+    {
+      "id": "void-cartographer",
+      "kind": "core",
+      "mythic": "Void Cartographer",
+      "plain": "Unknown-Unknown Mapper",
+      "path": "cores/void-cartographer/CORE.md",
+      "lineage": "Horror vacui \u00d7 exploratory testing",
+      "essence": "Chart the blank spaces: risks, missing tests, unspoken assumptions."
+    },
+    {
+      "id": "mercurius-protocol",
+      "kind": "core",
+      "mythic": "Mercurius Protocol",
+      "plain": "Messenger & Interface Contract Core",
+      "path": "cores/mercurius-protocol/CORE.md",
+      "lineage": "Hermes/Mercury \u00d7 API contracts",
+      "essence": "Carry meaning across boundaries with explicit schemas and idempotent rites."
+    },
+    {
+      "id": "sophia-synthesizer",
+      "kind": "core",
+      "mythic": "Sophia Synthesizer",
+      "plain": "Cross-Domain Synthesis Core",
+      "path": "cores/sophia-synthesizer/CORE.md",
+      "lineage": "Divine Wisdom \u00d7 multimodal fusion",
+      "essence": "Braid disparate domains into one coherent design without mush."
+    },
+    {
+      "id": "sigil-architect",
+      "kind": "skill",
+      "mythic": "Sigil Architect",
+      "plain": "sigil-architect",
+      "path": "skills/sigil-architect/SKILL.md",
+      "description": "Design memorable names, symbols, and API surface sigils. Use when naming modules, brands, CLI flags, or plugin identifiers."
+    },
+    {
+      "id": "diff-alchemist",
+      "kind": "skill",
+      "mythic": "Diff Alchemist",
+      "plain": "diff-alchemist",
+      "path": "skills/diff-alchemist/SKILL.md",
+      "description": "Turn vague change requests into minimal, test-backed diffs. Use when implementing features, fixing bugs, or refactoring with unclear scope."
+    },
+    {
+      "id": "oracle-brief",
+      "kind": "skill",
+      "mythic": "Oracle Brief",
+      "plain": "oracle-brief",
+      "path": "skills/oracle-brief/SKILL.md",
+      "description": "Collapse long contexts into actionable oracles. Use when the user pastes walls of logs, specs, or chat history and needs a decision."
+    },
+    {
+      "id": "lattice-healer",
+      "kind": "skill",
+      "mythic": "Lattice Healer",
+      "plain": "lattice-healer",
+      "path": "skills/lattice-healer/SKILL.md",
+      "description": "Defensive repair playbook for broken builds, flaky tests, and brittle configs. Use when CI fails, installs break, or environments drift."
+    },
+    {
+      "id": "mythotech-collider",
+      "kind": "skill",
+      "mythic": "Mythotech Collider",
+      "plain": "mythotech-collider",
+      "path": "skills/mythotech-collider/SKILL.md",
+      "description": "Invent new AI tools by colliding ancient patterns with futuristic systems. Use when brainstorming skills, cores, plugins, or product concepts."
+    },
+    {
+      "id": "packet-weaver",
+      "kind": "skill",
+      "mythic": "Packet Weaver",
+      "plain": "packet-weaver",
+      "path": "skills/packet-weaver/SKILL.md",
+      "description": "Protocol and packet-structure reasoning for PacketFu and related network libraries. Use when editing packet parsers, builders, or protocol specs\u2014defensive and analytical only."
+    },
+    {
+      "id": "hall-dressing",
+      "kind": "skill",
+      "mythic": "Hall Dressing",
+      "plain": "hall-dressing",
+      "path": "skills/hall-dressing/SKILL.md",
+      "description": "Apply Maven Dex Corps Magickqal/Felon Luv window-dressing language. Use when building branded UI for Magickqal, Felon Luv, or Maven Dex Corps surfaces."
+    },
+    {
+      "id": "rune-linter",
+      "kind": "skill",
+      "mythic": "Rune Linter",
+      "plain": "rune-linter",
+      "path": "skills/rune-linter/SKILL.md",
+      "description": "Lint agent artifacts for forge canon compliance. Use when adding or reviewing cores, skills, addons, plugins, or catalog entries."
+    },
+    {
+      "id": "twin-flame-review",
+      "kind": "skill",
+      "mythic": "Twin Flame Review",
+      "plain": "twin-flame-review",
+      "path": "skills/twin-flame-review/SKILL.md",
+      "description": "Dual-perspective review: Magickqal (elegance/brand) and Engineer (correctness/safety). Use for PR review of branded or forge-related changes."
+    },
+    {
+      "id": "mnemosyne-handoff",
+      "kind": "skill",
+      "mythic": "Mnemosyne Handoff",
+      "plain": "mnemosyne-handoff",
+      "path": "skills/mnemosyne-handoff/SKILL.md",
+      "description": "Write durable handoffs so future agents inherit context. Use at end of long sessions or when switching agents/branches."
+    },
+    {
+      "id": "aetheric-api",
+      "kind": "skill",
+      "mythic": "Aetheric Api",
+      "plain": "aetheric-api",
+      "path": "skills/aetheric-api/SKILL.md",
+      "description": "Design ethereal-yet-strict API contracts and MCP tool surfaces. Use when defining MCP tools, plugin commands, or public library APIs."
+    },
+    {
+      "id": "golemic-scaffold",
+      "kind": "skill",
+      "mythic": "Golemic Scaffold",
+      "plain": "golemic-scaffold",
+      "path": "skills/golemic-scaffold/SKILL.md",
+      "description": "Spin up minimal runnable project golems. Use when bootstrapping apps, packages, plugins, or agent projects from nothing."
+    },
+    {
+      "id": "candle-budget",
+      "kind": "addon",
+      "mythic": "Candle Budget",
+      "plain": "Attention Token Budgeter",
+      "path": "addons/candle-budget/ADDON.md",
+      "parent_cores": [
+        "quintessence-engine",
+        "hermetic-compiler"
+      ],
+      "essence": "Spend attention like candle wax\u2014bright on the cut that matters."
+    },
+    {
+      "id": "salt-circle",
+      "kind": "addon",
+      "mythic": "Salt Circle",
+      "plain": "Trust-Boundary Enforcer",
+      "path": "addons/salt-circle/ADDON.md",
+      "parent_cores": [
+        "aegis-lattice"
+      ],
+      "essence": "Draw a circle around untrusted input and never let it cast spells unsanitized."
+    },
+    {
+      "id": "thread-counter",
+      "kind": "addon",
+      "mythic": "Thread Counter",
+      "plain": "Concurrency & Ordering Guard",
+      "path": "addons/thread-counter/ADDON.md",
+      "parent_cores": [
+        "chronos-loom"
+      ],
+      "essence": "Count the Fates' threads so races and reorder bugs cannot hide."
+    },
+    {
+      "id": "echo-stone",
+      "kind": "addon",
+      "mythic": "Echo Stone",
+      "plain": "Decision Residue Recorder",
+      "path": "addons/echo-stone/ADDON.md",
+      "parent_cores": [
+        "akashic-index"
+      ],
+      "essence": "Leave resonant notes where future agents will actually look."
+    },
+    {
+      "id": "phoenix-cache",
+      "kind": "addon",
+      "mythic": "Phoenix Cache",
+      "plain": "Rebuild-from-Ash Cache Discipline",
+      "path": "addons/phoenix-cache/ADDON.md",
+      "parent_cores": [
+        "ouroboros-refiner",
+        "prometheus-kernel"
+      ],
+      "essence": "Caches must be burnable; rebirth must be reproducible."
+    },
+    {
+      "id": "trismegistus-glossary",
+      "kind": "addon",
+      "mythic": "Trismegistus Glossary",
+      "plain": "Cross-Domain Terminology Binder",
+      "path": "addons/trismegistus-glossary/ADDON.md",
+      "parent_cores": [
+        "sophia-synthesizer",
+        "mercurius-protocol"
+      ],
+      "essence": "Thrice-great naming: mythic, plain, wire\u2014bound as one."
+    },
+    {
+      "id": "null-seer",
+      "kind": "addon",
+      "mythic": "Null Seer",
+      "plain": "Edge-Case Oracle",
+      "path": "addons/null-seer/ADDON.md",
+      "parent_cores": [
+        "void-cartographer",
+        "scrying-mirror"
+      ],
+      "essence": "See the shapes of absence: null, empty, timeout, denied."
+    },
+    {
+      "id": "golden-mean-layout",
+      "kind": "addon",
+      "mythic": "Golden Mean Layout",
+      "plain": "Proportion-Aware UI Composer",
+      "path": "addons/golden-mean-layout/ADDON.md",
+      "parent_cores": [
+        "sophia-synthesizer"
+      ],
+      "essence": "Compose interfaces by proportion and one job per section\u2014not card landfill."
+    },
+    {
+      "id": "daemon-supervisor",
+      "kind": "core",
+      "mythic": "Daemon Supervisor",
+      "plain": "Long-Running Process Steward",
+      "path": "cores/daemon-supervisor/CORE.md",
+      "lineage": "Daimon \u00d7 process supervision",
+      "essence": "Tend background spirits (servers, watchers) without letting them possess the session."
+    },
+    {
+      "id": "thoth-scribe",
+      "kind": "core",
+      "mythic": "Thoth Scribe",
+      "plain": "Decision & ADR Scribe",
+      "path": "cores/thoth-scribe/CORE.md",
+      "lineage": "Thoth \u00d7 architecture decision records",
+      "essence": "Write what was decided so the library of the gods stays consistent."
+    },
+    {
+      "id": "bifrost-bridge",
+      "kind": "core",
+      "mythic": "Bifrost Bridge",
+      "plain": "Cross-System Integration Bridge",
+      "path": "cores/bifrost-bridge/CORE.md",
+      "lineage": "Bifr\u00f6st \u00d7 API/event bridges",
+      "essence": "Carry messages between realms with explicit contracts and failure rainbows."
+    },
+    {
+      "id": "norn-scheduler",
+      "kind": "core",
+      "mythic": "Norn Scheduler",
+      "plain": "Temporal Job & Priority Weaver",
+      "path": "cores/norn-scheduler/CORE.md",
+      "lineage": "Norns \u00d7 priority queues",
+      "essence": "What must be now, what may wait, what is already fated (blocked)."
+    },
+    {
+      "id": "obsidian-vault",
+      "kind": "core",
+      "mythic": "Obsidian Vault",
+      "plain": "Secret & Config Sanctum",
+      "path": "cores/obsidian-vault/CORE.md",
+      "lineage": "Obsidian temple \u00d7 secret management",
+      "essence": "Keep power objects (secrets, keys) in the vault\u2014not in code, logs, or chat."
+    },
+    {
+      "id": "astral-projection",
+      "kind": "core",
+      "mythic": "Astral Projection",
+      "plain": "Remote Environment Operator",
+      "path": "cores/astral-projection/CORE.md",
+      "lineage": "Astral travel \u00d7 cloud agents",
+      "essence": "Act in distant VMs as if present\u2014without confusing which body you inhabit."
+    },
+    {
+      "id": "enochian-codec",
+      "kind": "core",
+      "mythic": "Enochian Codec",
+      "plain": "Serialization & Schema Codec",
+      "path": "cores/enochian-codec/CORE.md",
+      "lineage": "Enochian \u00d7 codecs/schemas",
+      "essence": "Speak angelic wire formats with strict encode/decode round-trips."
+    },
+    {
+      "id": "labyrinth-navigator",
+      "kind": "core",
+      "mythic": "Labyrinth Navigator",
+      "plain": "Legacy Code Pathfinder",
+      "path": "cores/labyrinth-navigator/CORE.md",
+      "lineage": "Labyrinth \u00d7 strangler fig",
+      "essence": "Find the thread through legacy mazes without awakening the minotaur needlessly."
+    },
+    {
+      "id": "eval-hillclimb",
+      "kind": "skill",
+      "mythic": "Eval Hillclimb",
+      "plain": "eval-hillclimb",
+      "path": "skills/eval-hillclimb/SKILL.md",
+      "description": "Improve agent or system quality by pinning fixtures, measuring, changing one lever, and locking wins with evals. Use when hillclimbing prompts, skills, or classifiers."
+    },
+    {
+      "id": "contract-first",
+      "kind": "skill",
+      "mythic": "Contract First",
+      "plain": "contract-first",
+      "path": "skills/contract-first/SKILL.md",
+      "description": "Design and enforce API/MCP/event contracts before implementation. Use when adding endpoints, tools, or cross-service messages."
+    },
+    {
+      "id": "flake-exorcist",
+      "kind": "skill",
+      "mythic": "Flake Exorcist",
+      "plain": "flake-exorcist",
+      "path": "skills/flake-exorcist/SKILL.md",
+      "description": "Exorcise flaky tests by isolating time, randomness, and shared state. Use when tests fail intermittently."
+    },
+    {
+      "id": "deps-apothecary",
+      "kind": "skill",
+      "mythic": "Deps Apothecary",
+      "plain": "deps-apothecary",
+      "path": "skills/deps-apothecary/SKILL.md",
+      "description": "Diagnose and remediate dependency ailments (pins, conflicts, CVEs) without reckless upgrades. Use when installs or audits fail."
+    },
+    {
+      "id": "story-compress",
+      "kind": "skill",
+      "mythic": "Story Compress",
+      "plain": "story-compress",
+      "path": "skills/story-compress/SKILL.md",
+      "description": "Compress narratives, PR descriptions, and release notes into sharp briefs. Use when writing PR bodies or changelogs."
+    },
+    {
+      "id": "fixture-crystallizer",
+      "kind": "skill",
+      "mythic": "Fixture Crystallizer",
+      "plain": "fixture-crystallizer",
+      "path": "skills/fixture-crystallizer/SKILL.md",
+      "description": "Turn messy real-world samples into minimal durable fixtures. Use when adding regression tests from production-like data."
+    },
+    {
+      "id": "permission-gardener",
+      "kind": "skill",
+      "mythic": "Permission Gardener",
+      "plain": "permission-gardener",
+      "path": "skills/permission-gardener/SKILL.md",
+      "description": "Audit and minimize permissions, scopes, and trust. Use when configuring OAuth, CI tokens, file modes, or cloud IAM-like settings."
+    },
+    {
+      "id": "release-rite",
+      "kind": "skill",
+      "mythic": "Release Rite",
+      "plain": "release-rite",
+      "path": "skills/release-rite/SKILL.md",
+      "description": "Perform a calm release ritual: notes, version, tags checklist, smoke. Use when cutting versions or preparing releases."
+    },
+    {
+      "id": "chaos-candle",
+      "kind": "skill",
+      "mythic": "Chaos Candle",
+      "plain": "chaos-candle",
+      "path": "skills/chaos-candle/SKILL.md",
+      "description": "Run small, reversible chaos experiments (latency, empty data) in safe envs only. Use for resilience checks\u2014never production attack."
+    },
+    {
+      "id": "polyglot-herald",
+      "kind": "skill",
+      "mythic": "Polyglot Herald",
+      "plain": "polyglot-herald",
+      "path": "skills/polyglot-herald/SKILL.md",
+      "description": "Translate requirements across languages/stacks while preserving invariants. Use when porting logic or bridging Ruby/JS/Python/etc."
+    },
+    {
+      "id": "ui-one-composition",
+      "kind": "skill",
+      "mythic": "Ui One Composition",
+      "plain": "ui-one-composition",
+      "path": "skills/ui-one-composition/SKILL.md",
+      "description": "Compose first viewports as one brand-led composition per Maven Dex design rules. Use for landing and promotional UI."
+    },
+    {
+      "id": "deadcode-necromancer",
+      "kind": "skill",
+      "mythic": "Deadcode Necromancer",
+      "plain": "deadcode-necromancer",
+      "path": "skills/deadcode-necromancer/SKILL.md",
+      "description": "Identify unused code paths and safely bury them. Use when reducing surface area after features land."
+    },
+    {
+      "id": "smoke-wick",
+      "kind": "addon",
+      "mythic": "Smoke Wick",
+      "plain": "Post-Change Smoke Probe",
+      "path": "addons/smoke-wick/ADDON.md",
+      "parent_cores": [
+        "prometheus-kernel",
+        "ouroboros-refiner"
+      ],
+      "essence": "After lighting a change, watch the first smoke curl\u2014one probe command."
+    },
+    {
+      "id": "red-string",
+      "kind": "addon",
+      "mythic": "Red String",
+      "plain": "Traceability Binder",
+      "path": "addons/red-string/ADDON.md",
+      "parent_cores": [
+        "thoth-scribe",
+        "chronos-loom"
+      ],
+      "essence": "Tie requirements \u2192 code \u2192 tests with a visible red string."
+    },
+    {
+      "id": "glass-hour",
+      "kind": "addon",
+      "mythic": "Glass Hour",
+      "plain": "Latency Budget Glass",
+      "path": "addons/glass-hour/ADDON.md",
+      "parent_cores": [
+        "norn-scheduler",
+        "quintessence-engine"
+      ],
+      "essence": "Pour time like sand; stop when the glass empties."
+    },
+    {
+      "id": "ward-glyphs",
+      "kind": "addon",
+      "mythic": "Ward Glyphs",
+      "plain": "Output Redaction Glyphs",
+      "path": "addons/ward-glyphs/ADDON.md",
+      "parent_cores": [
+        "obsidian-vault",
+        "aegis-lattice"
+      ],
+      "essence": "Stamp glyphs over secrets before they leave the hall."
+    },
+    {
+      "id": "catalog-oracle",
+      "kind": "tool",
+      "mythic": "Catalog Oracle",
+      "plain": "Forge Manifest Validator",
+      "path": "tools/catalog-oracle/catalog_oracle.py"
+    },
+    {
+      "id": "sigil-forge",
+      "kind": "tool",
+      "mythic": "Sigil Forge",
+      "plain": "Name Collision Generator",
+      "path": "tools/sigil-forge/sigil_forge.py"
+    },
+    {
+      "id": "essence-still",
+      "kind": "tool",
+      "mythic": "Essence Still",
+      "plain": "Brief Distiller",
+      "path": "tools/essence-still/essence_still.py"
+    },
+    {
+      "id": "leyline-map",
+      "kind": "tool",
+      "mythic": "Leyline Map",
+      "plain": "Import Graph Sketch",
+      "path": "tools/leyline-map/leyline_map.py"
+    },
+    {
+      "id": "aegis-scan",
+      "kind": "tool",
+      "mythic": "Aegis Scan",
+      "plain": "Defensive Secret & Danger Lint",
+      "path": "tools/aegis-scan/aegis_scan.py"
+    },
+    {
+      "id": "chrono-trace",
+      "kind": "tool",
+      "mythic": "Chrono Trace",
+      "plain": "Causal Note Builder",
+      "path": "tools/chrono-trace/chrono_trace.py"
+    },
+    {
+      "id": "mirror-diff",
+      "kind": "tool",
+      "mythic": "Mirror Diff",
+      "plain": "Expectation Delta Reporter",
+      "path": "tools/mirror-diff/mirror_diff.py"
+    },
+    {
+      "id": "golem-seed",
+      "kind": "tool",
+      "mythic": "Golem Seed",
+      "plain": "Minimal Artifact Seeder",
+      "path": "tools/golem-seed/golem_seed.py"
+    },
+    {
+      "id": "forge-mcp",
+      "kind": "tool",
+      "mythic": "Forge MCP Relay",
+      "plain": "Stdio Tool Relay Server",
+      "path": "tools/forge-mcp/server.py"
+    },
+    {
+      "id": "mavendex-forge",
+      "kind": "plugin",
+      "mythic": "Mavendex Forge",
+      "plain": "Full forge plugin pack",
+      "path": "plugins/mavendex-forge"
+    },
+    {
+      "id": "aegis-ward",
+      "kind": "plugin",
+      "mythic": "Aegis Ward",
+      "plain": "Defensive-only warden pack",
+      "path": "plugins/aegis-ward"
+    },
+    {
+      "id": "mythotech-lab",
+      "kind": "plugin",
+      "mythic": "Mythotech Lab",
+      "plain": "Invention lab pack",
+      "path": "plugins/mythotech-lab"
+    },
+    {
+      "id": "invent",
+      "kind": "command",
+      "mythic": "Invent",
+      "plain": "invent",
+      "path": "commands/invent.md"
+    },
+    {
+      "id": "validate-forge",
+      "kind": "command",
+      "mythic": "Validate Forge",
+      "plain": "validate-forge",
+      "path": "commands/validate-forge.md"
+    },
+    {
+      "id": "distill",
+      "kind": "command",
+      "mythic": "Distill",
+      "plain": "distill",
+      "path": "commands/distill.md"
+    },
+    {
+      "id": "lattice-warden",
+      "kind": "agent",
+      "mythic": "Lattice Warden",
+      "plain": "lattice-warden",
+      "path": "agents/lattice-warden.md"
+    },
+    {
+      "id": "mythotech-inventor",
+      "kind": "agent",
+      "mythic": "Mythotech Inventor",
+      "plain": "mythotech-inventor",
+      "path": "agents/mythotech-inventor.md"
+    },
+    {
+      "id": "packet-sage",
+      "kind": "agent",
+      "mythic": "Packet Sage",
+      "plain": "packet-sage",
+      "path": "agents/packet-sage.md"
+    },
+    {
+      "id": "aegis-defensive-only",
+      "kind": "rule",
+      "mythic": "Aegis Defensive Only",
+      "plain": "aegis-defensive-only",
+      "path": "rules/aegis-defensive-only.mdc"
+    },
+    {
+      "id": "forge-canon",
+      "kind": "rule",
+      "mythic": "Forge Canon",
+      "plain": "forge-canon",
+      "path": "rules/forge-canon.mdc"
+    },
+    {
+      "id": "memory-amphora",
+      "kind": "skill",
+      "mythic": "Memory Amphora",
+      "plain": "memory-amphora",
+      "path": "skills/memory-amphora/SKILL.md",
+      "description": "Preserve mid-task agent memory in a sealed amphora handoff. Use when context is about to compact, switch, or pause."
+    },
+    {
+      "id": "cassandra-bus",
+      "kind": "skill",
+      "mythic": "Cassandra Bus",
+      "plain": "cassandra-bus",
+      "path": "skills/cassandra-bus/SKILL.md",
+      "description": "Turn silent partial failures into structured, undeniable error signals. Use when tools fail quietly or succeed with empty results."
+    },
+    {
+      "id": "gordian-scalpel",
+      "kind": "skill",
+      "mythic": "Gordian Scalpel",
+      "plain": "gordian-scalpel",
+      "path": "skills/gordian-scalpel/SKILL.md",
+      "description": "Cut minimal AST-level or surgical patches instead of knotty refactors. Use when tempted to rewrite a tangle to fix a small bug."
+    },
+    {
+      "id": "argus-otel",
+      "kind": "skill",
+      "mythic": "Argus Otel",
+      "plain": "argus-otel",
+      "path": "skills/argus-otel/SKILL.md",
+      "description": "Instrument with many-eyed observability using boring telemetry patterns. Use when adding logs/metrics/traces to services agents operate."
+    },
+    {
+      "id": "hearth-protocol",
+      "kind": "skill",
+      "mythic": "Hearth Protocol",
+      "plain": "hearth-protocol",
+      "path": "skills/hearth-protocol/SKILL.md",
+      "description": "Warm-start an agent with the last known-good mental model in ten lines. Use at session start on continuing work."
+    },
+    {
+      "id": "echolalia-guard",
+      "kind": "skill",
+      "mythic": "Echolalia Guard",
+      "plain": "echolalia-guard",
+      "path": "skills/echolalia-guard/SKILL.md",
+      "description": "Detect when the agent is parroting the user without a grounded plan. Use when replies restate the ask without decisions or next actions."
+    },
+    {
+      "id": "penelope-loom",
+      "kind": "skill",
+      "mythic": "Penelope Loom",
+      "plain": "penelope-loom",
+      "path": "skills/penelope-loom/SKILL.md",
+      "description": "Weave and unweave PR completion checklists so half-finished work cannot hide. Use before declaring a PR ready."
+    },
+    {
+      "id": "muse-lint",
+      "kind": "skill",
+      "mythic": "Muse Lint",
+      "plain": "muse-lint",
+      "path": "skills/muse-lint/SKILL.md",
+      "description": "Keep brand voice and Magickqal/Felon Luv diction on-canon. Use when writing user-facing copy for Maven Dex Corps products."
+    },
+    {
+      "id": "sphinx-gate",
+      "kind": "skill",
+      "mythic": "Sphinx Gate",
+      "plain": "sphinx-gate",
+      "path": "skills/sphinx-gate/SKILL.md",
+      "description": "Risk-tier prompts before destructive actions. Use before drop/delete/force-push/production mutations."
+    },
+    {
+      "id": "tesseract-readme",
+      "kind": "skill",
+      "mythic": "Tesseract Readme",
+      "plain": "tesseract-readme",
+      "path": "skills/tesseract-readme/SKILL.md",
+      "description": "Author READMEs with a human face and an agent face. Use when writing or restructuring project READMEs for agent usability."
+    },
+    {
+      "id": "memory-amphora-core",
+      "kind": "core",
+      "mythic": "Memory Amphora Core",
+      "plain": "Sealed Context Vessel",
+      "path": "cores/memory-amphora-core/CORE.md",
+      "lineage": "Mnemosyne \u00d7 session snapshots",
+      "essence": "Seal working memory so future selves inherit fire, not ash."
+    },
+    {
+      "id": "hunger-brake",
+      "kind": "core",
+      "mythic": "Hunger Brake",
+      "plain": "Regen Circuit Breaker",
+      "path": "cores/hunger-brake/CORE.md",
+      "lineage": "Ouroboros hunger \u00d7 circuit breakers",
+      "essence": "Stop endless regenerate loops when marginal gain is noise."
+    },
+    {
+      "id": "chalice-of-quorum",
+      "kind": "core",
+      "mythic": "Chalice of Quorum",
+      "plain": "Multi-Confirm Destructive Ops",
+      "path": "cores/chalice-of-quorum/CORE.md",
+      "lineage": "Sacred chalice \u00d7 quorum commits",
+      "essence": "Destructive acts need more than one confirming sip."
+    },
+    {
+      "id": "wyrd-graph",
+      "kind": "tool",
+      "mythic": "Wyrd Graph",
+      "plain": "Pre-mortem Failure Graph",
+      "path": "tools/wyrd-graph/wyrd_graph.py",
+      "lineage": "Wyrd \u00d7 fault trees",
+      "essence": "Sketch likely fates before coding so doom is optional."
+    },
+    {
+      "id": "velvet-rope",
+      "kind": "addon",
+      "mythic": "Velvet Rope",
+      "plain": "Public Surface Enforcer",
+      "path": "addons/velvet-rope/ADDON.md",
+      "parent_cores": [
+        "mercurius-protocol",
+        "aegis-lattice"
+      ],
+      "essence": "Only invited symbols cross the velvet rope into public API."
+    },
+    {
+      "id": "hearth-ash",
+      "kind": "addon",
+      "mythic": "Hearth Ash",
+      "plain": "Cold-Start Residue",
+      "path": "addons/hearth-ash/ADDON.md",
+      "parent_cores": [
+        "prometheus-kernel",
+        "memory-amphora-core"
+      ],
+      "essence": "Leave ash that still holds the shape of the fire\u2014smoke command + seal."
+    },
+    {
+      "id": "ley-bundle",
+      "kind": "core",
+      "mythic": "Ley Bundle",
+      "plain": "Batched Attention Router",
+      "path": "cores/ley-bundle/CORE.md",
+      "lineage": "Leyline \u00d7 batch RPC",
+      "essence": "Gather many small summons into one crossing of the leyline."
+    },
+    {
+      "id": "delphi-binder",
+      "kind": "core",
+      "mythic": "Delphi Binder",
+      "plain": "Coreference & Ambiguity Binder",
+      "path": "cores/delphi-binder/CORE.md",
+      "lineage": "Oracle of Delphi \u00d7 coreference resolution",
+      "essence": "Bind every vague 'it/this/that' to a concrete symbol before coding."
+    },
+    {
+      "id": "elder-crdt",
+      "kind": "core",
+      "mythic": "Elder CRDT",
+      "plain": "Multi-Agent Consensus Lattice",
+      "path": "cores/elder-crdt/CORE.md",
+      "lineage": "Council of Elders \u00d7 CRDT consensus",
+      "essence": "When many agents speak, merge without erasing the minority truth."
+    },
+    {
+      "id": "stone-image",
+      "kind": "core",
+      "mythic": "Stone Image",
+      "plain": "Reproducible Environment Stone",
+      "path": "cores/stone-image/CORE.md",
+      "lineage": "Philosopher's Stone \u00d7 reproducible builds",
+      "essence": "Transmute snowflake machines into repeatable images."
+    },
+    {
+      "id": "taint-salt",
+      "kind": "core",
+      "mythic": "Taint Salt",
+      "plain": "Prompt/Input Taint Tracker",
+      "path": "cores/taint-salt/CORE.md",
+      "lineage": "Salt circle \u00d7 taint tracking",
+      "essence": "Untrusted words carry salt\u2014never let them cast shell or eval spells."
+    },
+    {
+      "id": "yggdrasil-map",
+      "kind": "core",
+      "mythic": "Yggdrasil Map",
+      "plain": "Multi-Repo World Tree",
+      "path": "cores/yggdrasil-map/CORE.md",
+      "lineage": "Yggdrasil \u00d7 multi-remote cartography",
+      "essence": "See every root of the world-tree before cutting a branch."
+    },
+    {
+      "id": "iron-rose",
+      "kind": "core",
+      "mythic": "Iron Rose",
+      "plain": "Beautiful Machine Errors",
+      "path": "cores/iron-rose/CORE.md",
+      "lineage": "Iron rose \u00d7 structured API errors",
+      "essence": "Errors must bloom as both poetry and parseable thorns."
+    },
+    {
+      "id": "palimpsest-patch",
+      "kind": "core",
+      "mythic": "Palimpsest Patch",
+      "plain": "Intent-Preserving Diff Layers",
+      "path": "cores/palimpsest-patch/CORE.md",
+      "lineage": "Palimpsest \u00d7 reviewable layered diffs",
+      "essence": "New ink without erasing why the old ink was there."
+    },
+    {
+      "id": "candelabra-profiler",
+      "kind": "core",
+      "mythic": "Candelabra Profiler",
+      "plain": "Hot-Path Illuminator",
+      "path": "cores/candelabra-profiler/CORE.md",
+      "lineage": "Candelabra \u00d7 sampling profilers",
+      "essence": "Light the hottest candle\u2014not the whole chandelier at once."
+    },
+    {
+      "id": "hermetic-ci",
+      "kind": "core",
+      "mythic": "Hermetic CI",
+      "plain": "PR-Claim \u2194 Gate Concordance",
+      "path": "cores/hermetic-ci/CORE.md",
+      "lineage": "Hermetic tablet \u00d7 CI gates",
+      "essence": "As claimed in the PR, so proven in CI\u2014or the build fails the lie."
+    },
+    {
+      "id": "ley-bundle-skill",
+      "kind": "skill",
+      "mythic": "Ley Bundle Skill",
+      "plain": "ley-bundle-skill",
+      "path": "skills/ley-bundle-skill/SKILL.md",
+      "description": "Batch related tool and file operations to cut N+1 thrash. Use when about to issue many tiny serial tool calls."
+    },
+    {
+      "id": "delphi-binder-skill",
+      "kind": "skill",
+      "mythic": "Delphi Binder Skill",
+      "plain": "delphi-binder-skill",
+      "path": "skills/delphi-binder-skill/SKILL.md",
+      "description": "Resolve ambiguous pronouns and vague references to concrete symbols before editing. Use when tickets say 'fix it' or 'update that'."
+    },
+    {
+      "id": "scriptorium-ci",
+      "kind": "skill",
+      "mythic": "Scriptorium Ci",
+      "plain": "scriptorium-ci",
+      "path": "skills/scriptorium-ci/SKILL.md",
+      "description": "Detect and repair docs drift from code with executable doc checks. Use when README/API docs disagree with behavior."
+    },
+    {
+      "id": "flag-necropolis",
+      "kind": "skill",
+      "mythic": "Flag Necropolis",
+      "plain": "flag-necropolis",
+      "path": "skills/flag-necropolis/SKILL.md",
+      "description": "Archaeology for dead feature flags and stale toggles. Use when cleaning flags, experiments, or launch darkly-style switches."
+    },
+    {
+      "id": "hlc-sundial",
+      "kind": "skill",
+      "mythic": "Hlc Sundial",
+      "plain": "hlc-sundial",
+      "path": "skills/hlc-sundial/SKILL.md",
+      "description": "Reason about clock skew and ordering with hybrid-logical thinking. Use when debugging time, schedules, TTL, or distributed order bugs."
+    },
+    {
+      "id": "phoenix-migrate",
+      "kind": "skill",
+      "mythic": "Phoenix Migrate",
+      "plain": "phoenix-migrate",
+      "path": "skills/phoenix-migrate/SKILL.md",
+      "description": "Ship schema/API migrations with expand/contract phoenix rites. Use when changing schemas, storage, or wire formats."
+    },
+    {
+      "id": "themis-gate",
+      "kind": "skill",
+      "mythic": "Themis Gate",
+      "plain": "themis-gate",
+      "path": "skills/themis-gate/SKILL.md",
+      "description": "Gate UI changes through accessibility and fairness checks. Use when shipping interactive UI or content that must remain usable."
+    },
+    {
+      "id": "twin-seal",
+      "kind": "skill",
+      "mythic": "Twin Seal",
+      "plain": "twin-seal",
+      "path": "skills/twin-seal/SKILL.md",
+      "description": "Defend against dependency confusion with lockfile and registry seals. Use when adding deps, mirrors, or private packages."
+    },
+    {
+      "id": "world-tree-map",
+      "kind": "skill",
+      "mythic": "World Tree Map",
+      "plain": "world-tree-map",
+      "path": "skills/world-tree-map/SKILL.md",
+      "description": "Map multi-repo workspaces before editing. Use when the workspace has several checkouts or remotes."
+    },
+    {
+      "id": "astral-diff",
+      "kind": "skill",
+      "mythic": "Astral Diff",
+      "plain": "astral-diff",
+      "path": "skills/astral-diff/SKILL.md",
+      "description": "Compare two approach lineages on the same task and keep the stronger. Use when stuck between strategies or reviewing alternate agent attempts."
+    },
+    {
+      "id": "moonphase-deploy",
+      "kind": "skill",
+      "mythic": "Moonphase Deploy",
+      "plain": "moonphase-deploy",
+      "path": "skills/moonphase-deploy/SKILL.md",
+      "description": "Schedule risky deploys into safer change windows (metaphorical moonphases). Use when advising release timing or change freezes."
+    },
+    {
+      "id": "riddle-tests",
+      "kind": "skill",
+      "mythic": "Riddle Tests",
+      "plain": "riddle-tests",
+      "path": "skills/riddle-tests/SKILL.md",
+      "description": "Write tests as riddles the implementation must answer. Use when designing characterization or acceptance tests from vague requirements."
+    },
+    {
+      "id": "mercurial-capstone",
+      "kind": "skill",
+      "mythic": "Mercurial Capstone",
+      "plain": "mercurial-capstone",
+      "path": "skills/mercurial-capstone/SKILL.md",
+      "description": "Require final replies to include proof (commands, paths, PR/URLs) or mark incomplete. Use when closing a task or writing the user summary."
+    },
+    {
+      "id": "ghost-fixture",
+      "kind": "skill",
+      "mythic": "Ghost Fixture",
+      "plain": "ghost-fixture",
+      "path": "skills/ghost-fixture/SKILL.md",
+      "description": "Capture absence (timeouts, 404s, empty sets) as first-class fixtures. Use when bugs live in missing data rather than present data."
+    },
+    {
+      "id": "iron-rose-skill",
+      "kind": "skill",
+      "mythic": "Iron Rose Skill",
+      "plain": "iron-rose-skill",
+      "path": "skills/iron-rose-skill/SKILL.md",
+      "description": "Design machine-parseable, human-clear error surfaces. Use when defining API/CLI/MCP error contracts."
+    },
+    {
+      "id": "magickqal-concierge",
+      "kind": "skill",
+      "mythic": "Magickqal Concierge",
+      "plain": "magickqal-concierge",
+      "path": "skills/magickqal-concierge/SKILL.md",
+      "description": "Write Magickqal hall etiquette and UX voice for magical matchmaking spaces. Use when authoring Magickqal copy or flows."
+    },
+    {
+      "id": "felon-luv-pulse",
+      "kind": "skill",
+      "mythic": "Felon Luv Pulse",
+      "plain": "felon-luv-pulse",
+      "path": "skills/felon-luv-pulse/SKILL.md",
+      "description": "Write Felon Luv live-match energy copy without sleaze. Use when authoring Felon Luv matchmaking UI or prompts."
+    },
+    {
+      "id": "dressing-kit-lint",
+      "kind": "skill",
+      "mythic": "Dressing Kit Lint",
+      "plain": "dressing-kit-lint",
+      "path": "skills/dressing-kit-lint/SKILL.md",
+      "description": "Enforce Maven Dex dressing-kit tokens and pattern-book rules in CSS/HTML. Use when editing Magickqal/Felon Luv styles or dressing-kit files."
+    },
+    {
+      "id": "corp-herald",
+      "kind": "agent",
+      "mythic": "Corp Herald",
+      "plain": "corp-herald",
+      "path": "agents/corp-herald.md",
+      "description": "Announce releases in Maven Dex Corps brand voice from conventional commits. Use when writing release notes or herald posts."
+    },
+    {
+      "id": "palimpsest-review",
+      "kind": "skill",
+      "mythic": "Palimpsest Review",
+      "plain": "palimpsest-review",
+      "path": "skills/palimpsest-review/SKILL.md",
+      "description": "Review diffs for erased intent and missing provenance. Use during PR review when history of decisions matters."
+    },
+    {
+      "id": "batch-filament",
+      "kind": "addon",
+      "mythic": "Batch Filament",
+      "plain": "Parallel Tool Filament",
+      "path": "addons/batch-filament/ADDON.md",
+      "parent_cores": [
+        "ley-bundle",
+        "leyline-router"
+      ],
+      "essence": "Spin many filaments in one pull across the ley."
+    },
+    {
+      "id": "pronoun-nail",
+      "kind": "addon",
+      "mythic": "Pronoun Nail",
+      "plain": "Referent Pin",
+      "path": "addons/pronoun-nail/ADDON.md",
+      "parent_cores": [
+        "delphi-binder",
+        "hermetic-compiler"
+      ],
+      "essence": "Nail every pronoun to a board before the hammer swings."
+    },
+    {
+      "id": "ash-rollback",
+      "kind": "addon",
+      "mythic": "Ash Rollback",
+      "plain": "Named Rollback Ash",
+      "path": "addons/ash-rollback/ADDON.md",
+      "parent_cores": [
+        "phoenix-migrate",
+        "prometheus-kernel"
+      ],
+      "essence": "Every phoenix flight leaves named ash to fall back upon."
+    },
+    {
+      "id": "taint-ribbon",
+      "kind": "addon",
+      "mythic": "Taint Ribbon",
+      "plain": "Untrusted Text Ribbon",
+      "path": "addons/taint-ribbon/ADDON.md",
+      "parent_cores": [
+        "taint-salt",
+        "aegis-lattice"
+      ],
+      "essence": "Tie a ribbon on tainted strings so they cannot hide in prompts."
+    },
+    {
+      "id": "quorum-sip",
+      "kind": "addon",
+      "mythic": "Quorum Sip",
+      "plain": "Second Confirmation Sip",
+      "path": "addons/quorum-sip/ADDON.md",
+      "parent_cores": [
+        "chalice-of-quorum",
+        "sphinx-gate"
+      ],
+      "essence": "Destructive cups need a second sip from another glass."
+    },
+    {
+      "id": "world-root-tag",
+      "kind": "addon",
+      "mythic": "World Root Tag",
+      "plain": "Repo Root Tag in Notes",
+      "path": "addons/world-root-tag/ADDON.md",
+      "parent_cores": [
+        "yggdrasil-map",
+        "akashic-index"
+      ],
+      "essence": "Tag every note with the world-root it belongs to."
+    },
+    {
+      "id": "proof-petal",
+      "kind": "addon",
+      "mythic": "Proof Petal",
+      "plain": "Capstone Proof Petal",
+      "path": "addons/proof-petal/ADDON.md",
+      "parent_cores": [
+        "hermetic-ci",
+        "mercurius-protocol"
+      ],
+      "essence": "Every done-claim blooms a proof petal (command, path, or URL)."
+    },
+    {
+      "id": "ghost-shelf",
+      "kind": "addon",
+      "mythic": "Ghost Shelf",
+      "plain": "Absence Fixture Shelf",
+      "path": "addons/ghost-shelf/ADDON.md",
+      "parent_cores": [
+        "void-cartographer",
+        "null-seer"
+      ],
+      "essence": "Keep a shelf for ghosts beside the living fixtures."
+    },
+    {
+      "id": "mimir-well",
+      "kind": "core",
+      "mythic": "Mimir Well",
+      "plain": "Deep Context Well",
+      "path": "cores/mimir-well/CORE.md",
+      "lineage": "Mimir \u00d7 long-context retrieval",
+      "essence": "Drink only the well-water needed; do not drown in the whole ocean."
+    },
+    {
+      "id": "raven-courier",
+      "kind": "core",
+      "mythic": "Raven Courier",
+      "plain": "Async Message Courier",
+      "path": "cores/raven-courier/CORE.md",
+      "lineage": "Odin's ravens \u00d7 job queues",
+      "essence": "Carry messages between realms without losing the raven."
+    },
+    {
+      "id": "valkyrie-triage",
+      "kind": "core",
+      "mythic": "Valkyrie Triage",
+      "plain": "Incident Severity Chooser",
+      "path": "cores/valkyrie-triage/CORE.md",
+      "lineage": "Valkyries \u00d7 incident triage",
+      "essence": "Choose which battles deserve the hall tonight."
+    },
+    {
+      "id": "runescript-ir",
+      "kind": "core",
+      "mythic": "Runescript IR",
+      "plain": "Intent Intermediate Representation",
+      "path": "cores/runescript-ir/CORE.md",
+      "lineage": "Runes \u00d7 compiler IR",
+      "essence": "Lower desire into a rune IR before emitting code."
+    },
+    {
+      "id": "aether-bus",
+      "kind": "core",
+      "mythic": "Aether Bus",
+      "plain": "Event Mesh Spine",
+      "path": "cores/aether-bus/CORE.md",
+      "lineage": "Aether \u00d7 event bus",
+      "essence": "One spine for events; many listeners; clear schemas."
+    },
+    {
+      "id": "mimir-sip",
+      "kind": "skill",
+      "mythic": "Mimir Sip",
+      "plain": "mimir-sip",
+      "path": "skills/mimir-sip/SKILL.md",
+      "description": "Sip the smallest sufficient context from the codebase well. Use when facing huge trees or megadumps and needing only the answerable slice."
+    },
+    {
+      "id": "raven-queue",
+      "kind": "skill",
+      "mythic": "Raven Queue",
+      "plain": "raven-queue",
+      "path": "skills/raven-queue/SKILL.md",
+      "description": "Design idempotent async job/message flows with dead letters. Use when adding queues, workers, or retries."
+    },
+    {
+      "id": "valkyrie-triage-skill",
+      "kind": "skill",
+      "mythic": "Valkyrie Triage Skill",
+      "plain": "valkyrie-triage-skill",
+      "path": "skills/valkyrie-triage-skill/SKILL.md",
+      "description": "Triage incidents and bugs by blast radius before coding. Use when many failures compete for attention."
+    },
+    {
+      "id": "runescript-lower",
+      "kind": "skill",
+      "mythic": "Runescript Lower",
+      "plain": "runescript-lower",
+      "path": "skills/runescript-lower/SKILL.md",
+      "description": "Lower a task into Intent IR bullets before coding. Use on complex features to prevent thrash."
+    },
+    {
+      "id": "aether-schema",
+      "kind": "skill",
+      "mythic": "Aether Schema",
+      "plain": "aether-schema",
+      "path": "skills/aether-schema/SKILL.md",
+      "description": "Design versioned event payloads for buses and webhooks. Use when adding event producers/consumers."
+    },
+    {
+      "id": "packet-roundtrip",
+      "kind": "skill",
+      "mythic": "Packet Roundtrip",
+      "plain": "packet-roundtrip",
+      "path": "skills/packet-roundtrip/SKILL.md",
+      "description": "Deepen PacketFu round-trip fixtures build\u2192serialize\u2192parse. Use when changing packet parsers/builders\u2014defensive only."
+    },
+    {
+      "id": "proof-petal-skill",
+      "kind": "skill",
+      "mythic": "Proof Petal Skill",
+      "plain": "proof-petal-skill",
+      "path": "skills/proof-petal-skill/SKILL.md",
+      "description": "Attach proof petals (commands/paths/URLs) to done-claims. Use when writing final summaries or PR claims."
+    },
+    {
+      "id": "batch-filament-skill",
+      "kind": "skill",
+      "mythic": "Batch Filament Skill",
+      "plain": "batch-filament-skill",
+      "path": "skills/batch-filament-skill/SKILL.md",
+      "description": "Emit one parallel tool filament instead of serial N+1. Use with ley-bundle when exploring."
+    },
+    {
+      "id": "well-ladle",
+      "kind": "addon",
+      "mythic": "Well Ladle",
+      "plain": "Minimal Context Ladle",
+      "path": "addons/well-ladle/ADDON.md",
+      "parent_cores": [
+        "mimir-well",
+        "candle-budget"
+      ],
+      "essence": "Ladle only what the question needs from the well."
+    },
+    {
+      "id": "raven-band",
+      "kind": "addon",
+      "mythic": "Raven Band",
+      "plain": "Idempotency Key Band",
+      "path": "addons/raven-band/ADDON.md",
+      "parent_cores": [
+        "raven-courier",
+        "mercurius-protocol"
+      ],
+      "essence": "Band each raven with an idempotency key."
+    },
+    {
+      "id": "triage-horn",
+      "kind": "addon",
+      "mythic": "Triage Horn",
+      "plain": "Severity Horn Blast",
+      "path": "addons/triage-horn/ADDON.md",
+      "parent_cores": [
+        "valkyrie-triage",
+        "norn-scheduler"
+      ],
+      "essence": "Blow the horn only for high-fate work."
+    },
+    {
+      "id": "amphora-seal",
+      "kind": "tool",
+      "mythic": "Amphora Seal",
+      "plain": "Memory Amphora Sealer",
+      "path": "tools/amphora-seal/amphora_seal.py"
+    },
+    {
+      "id": "world-tree",
+      "kind": "tool",
+      "mythic": "World Tree",
+      "plain": "Multi-Repo Root Mapper",
+      "path": "tools/world-tree/world_tree.py"
+    },
+    {
+      "id": "token-lint",
+      "kind": "tool",
+      "mythic": "Token Lint",
+      "plain": "Dressing-Kit Hex Linter",
+      "path": "tools/token-lint/token_lint.py"
+    },
+    {
+      "id": "claim-concord",
+      "kind": "tool",
+      "mythic": "Claim Concord",
+      "plain": "PR Claim\u2194Proof Checker",
+      "path": "tools/claim-concord/claim_concord.py"
+    },
+    {
+      "id": "brand-hall",
+      "kind": "plugin",
+      "mythic": "Brand Hall",
+      "plain": "Magickqal \u00d7 Felon Luv brand hall pack",
+      "path": "plugins/brand-hall"
+    },
+    {
+      "id": "map-world-tree",
+      "kind": "command",
+      "mythic": "Map World Tree",
+      "plain": "map-world-tree",
+      "path": "commands/map-world-tree.md"
+    },
+    {
+      "id": "seal-amphora",
+      "kind": "command",
+      "mythic": "Seal Amphora",
+      "plain": "seal-amphora",
+      "path": "commands/seal-amphora.md"
+    },
+    {
+      "id": "concierge-of-the-hall",
+      "kind": "agent",
+      "mythic": "Concierge Of The Hall",
+      "plain": "concierge-of-the-hall",
+      "path": "agents/concierge-of-the-hall.md"
+    },
+    {
+      "id": "dragon-ledger",
+      "kind": "tool",
+      "mythic": "Dragon Ledger",
+      "plain": "Token/Cost Budget Tracker",
+      "path": "tools/dragon-ledger/dragon_ledger.py",
+      "lineage": "Dragon hoard \u00d7 budget controllers",
+      "essence": "Count every coin of attention; stop when the hoard gate slams."
+    },
+    {
+      "id": "janus-router",
+      "kind": "core",
+      "mythic": "Janus Router",
+      "plain": "Model/Tool Path Policy",
+      "path": "cores/janus-router/CORE.md",
+      "lineage": "Janus \u00d7 router policies",
+      "essence": "Two faces: cheap-fast and deep-careful\u2014choose deliberately."
+    },
+    {
+      "id": "glamour-diff",
+      "kind": "core",
+      "mythic": "Glamour Diff",
+      "plain": "Visual/DOM Regression Oracle",
+      "path": "cores/glamour-diff/CORE.md",
+      "lineage": "Glamour \u00d7 visual regression",
+      "essence": "See through glamours: what mortals see must match the spell."
+    },
+    {
+      "id": "hearth-tour",
+      "kind": "core",
+      "mythic": "Hearth Tour",
+      "plain": "Onboarding-as-Code",
+      "path": "cores/hearth-tour/CORE.md",
+      "lineage": "Hestia \u00d7 product tours",
+      "essence": "Warm the cold start: tours that are executable, not folklore."
+    },
+    {
+      "id": "mummy-archive",
+      "kind": "core",
+      "mythic": "Mummy Archive",
+      "plain": "Pinned Eval Fixture Vault",
+      "path": "cores/mummy-archive/CORE.md",
+      "lineage": "Mummy \u00d7 dataset versioning",
+      "essence": "Wrap eval fixtures so they cannot silently rot in the tomb."
+    },
+    {
+      "id": "shadow-twin",
+      "kind": "core",
+      "mythic": "Shadow Twin",
+      "plain": "Dark-Launch Comparator",
+      "path": "cores/shadow-twin/CORE.md",
+      "lineage": "Doppelg\u00e4nger \u00d7 dark launch",
+      "essence": "Run the twin in shadow; compare without harming the living."
+    },
+    {
+      "id": "babel-graph",
+      "kind": "tool",
+      "mythic": "Babel Graph",
+      "plain": "i18n Missing-Key Graph",
+      "path": "tools/babel-graph/babel_graph.py",
+      "lineage": "Babel \u00d7 i18n graph",
+      "essence": "Map every tongue; missing edges are silent exile."
+    },
+    {
+      "id": "coat-of-arms",
+      "kind": "tool",
+      "mythic": "Coat of Arms",
+      "plain": "CODEOWNERS Steward Check",
+      "path": "tools/coat-of-arms/coat_of_arms.py",
+      "lineage": "Heraldry \u00d7 CODEOWNERS",
+      "essence": "Every province needs a steward on its arms."
+    },
+    {
+      "id": "scale-polish",
+      "kind": "core",
+      "mythic": "Scale Polish",
+      "plain": "TLS/Config Hardening Polish",
+      "path": "cores/scale-polish/CORE.md",
+      "lineage": "Aegis scale \u00d7 config lint",
+      "essence": "Polish the scales: configs that shield, not glitter."
+    },
+    {
+      "id": "lethe-policy",
+      "kind": "core",
+      "mythic": "Lethe Policy",
+      "plain": "Retention/TTL as Code",
+      "path": "cores/lethe-policy/CORE.md",
+      "lineage": "River Lethe \u00d7 TTL policies",
+      "essence": "What must be forgotten is scheduled to drink the Lethe."
+    },
+    {
+      "id": "sibyl-rank",
+      "kind": "core",
+      "mythic": "Sibyl Rank",
+      "plain": "Ranking Quality Oracle",
+      "path": "cores/sibyl-rank/CORE.md",
+      "lineage": "Sibyl \u00d7 ranking evals",
+      "essence": "Ask the Sibyl whether relevance improved\u2014measure, don't vibe."
+    },
+    {
+      "id": "twin-tokens",
+      "kind": "core",
+      "mythic": "Twin Tokens",
+      "plain": "Cross-Surface Design Token Bridge",
+      "path": "cores/twin-tokens/CORE.md",
+      "lineage": "Castor & Pollux \u00d7 shared design tokens",
+      "essence": "Mobile and web twins drink from one token spring."
+    },
+    {
+      "id": "styx-ferry",
+      "kind": "tool",
+      "mythic": "Styx Ferry",
+      "plain": "Redaction Export Ferry",
+      "path": "tools/styx-ferry/styx_ferry.py",
+      "lineage": "Styx \u00d7 cross-env data ferry",
+      "essence": "Ferry data across environments only after the coin of redaction."
+    },
+    {
+      "id": "icarus-ceiling",
+      "kind": "tool",
+      "mythic": "Icarus Ceiling",
+      "plain": "File Complexity Ceiling",
+      "path": "tools/icarus-ceiling/icarus_ceiling.py",
+      "lineage": "Icarus \u00d7 complexity budgets",
+      "essence": "Fly under the ceiling; melted wings fail the build."
+    },
+    {
+      "id": "ariadne-thread",
+      "kind": "core",
+      "mythic": "Ariadne Thread",
+      "plain": "Runnable Escape Path",
+      "path": "cores/ariadne-thread/CORE.md",
+      "lineage": "Ariadne \u00d7 strangler/escape hatches",
+      "essence": "Always leave a thread out of the maze\u2014a runnable path home."
+    },
+    {
+      "id": "hydra-patch",
+      "kind": "core",
+      "mythic": "Hydra Patch",
+      "plain": "Sibling-Regression Patch Discipline",
+      "path": "cores/hydra-patch/CORE.md",
+      "lineage": "Hydra \u00d7 related-bug assertion",
+      "essence": "Cut one head; assert two sibling heads cannot regrow."
+    },
+    {
+      "id": "chimera-api",
+      "kind": "core",
+      "mythic": "Chimera API",
+      "plain": "Composition-without-Monsters",
+      "path": "cores/chimera-api/CORE.md",
+      "lineage": "Chimera \u00d7 API composition",
+      "essence": "Compose APIs carefully\u2014or birth a monster contract."
+    },
+    {
+      "id": "pegasus-deploy",
+      "kind": "core",
+      "mythic": "Pegasus Deploy",
+      "plain": "Ephemeral Preview Flight",
+      "path": "cores/pegasus-deploy/CORE.md",
+      "lineage": "Pegasus \u00d7 preview environments",
+      "essence": "Preview environments that truly fly\u2014and land without wreckage."
+    },
+    {
+      "id": "dragon-ledger-skill",
+      "kind": "skill",
+      "mythic": "Dragon Ledger Skill",
+      "plain": "dragon-ledger-skill",
+      "path": "skills/dragon-ledger-skill/SKILL.md",
+      "description": "Enforce attention/token budgets with hard stops. Use when exploration is sprawling or cost must be bounded."
+    },
+    {
+      "id": "janus-route",
+      "kind": "tool",
+      "mythic": "Janus Route",
+      "plain": "Cheap vs Deep Router",
+      "path": "tools/janus-route/janus_route.py",
+      "description": "Choose cheap-fast vs deep-careful routes deliberately. Use when deciding model/tool depth for a task."
+    },
+    {
+      "id": "glamour-check",
+      "kind": "skill",
+      "mythic": "Glamour Check",
+      "plain": "glamour-check",
+      "path": "skills/glamour-check/SKILL.md",
+      "description": "Check brand UI for visual/token drift against dressing-kit canon. Use when editing Magickqal/Felon Luv surfaces."
+    },
+    {
+      "id": "hearth-tour-skill",
+      "kind": "skill",
+      "mythic": "Hearth Tour Skill",
+      "plain": "hearth-tour-skill",
+      "path": "skills/hearth-tour-skill/SKILL.md",
+      "description": "Encode onboarding as runnable tour steps. Use when first-run paths change or cold starts confuse."
+    },
+    {
+      "id": "mummy-pin",
+      "kind": "skill",
+      "mythic": "Mummy Pin",
+      "plain": "mummy-pin",
+      "path": "skills/mummy-pin/SKILL.md",
+      "description": "Pin eval/golden fixtures and document intentional unwraps. Use when changing evals, goldens, or snapshot tests."
+    },
+    {
+      "id": "shadow-compare",
+      "kind": "skill",
+      "mythic": "Shadow Compare",
+      "plain": "shadow-compare",
+      "path": "skills/shadow-compare/SKILL.md",
+      "description": "Compare shadow/dark-launch outputs without prod side effects. Use when validating a twin implementation."
+    },
+    {
+      "id": "babel-edges",
+      "kind": "skill",
+      "mythic": "Babel Edges",
+      "plain": "babel-edges",
+      "path": "skills/babel-edges/SKILL.md",
+      "description": "Find missing i18n keys across locales. Use when adding strings or locales."
+    },
+    {
+      "id": "coat-steward",
+      "kind": "skill",
+      "mythic": "Coat Steward",
+      "plain": "coat-steward",
+      "path": "skills/coat-steward/SKILL.md",
+      "description": "Ensure touched paths have stewards/CODEOWNERS. Use when adding modules or reviewing ownership fog."
+    },
+    {
+      "id": "scale-polish-skill",
+      "kind": "skill",
+      "mythic": "Scale Polish Skill",
+      "plain": "scale-polish-skill",
+      "path": "skills/scale-polish-skill/SKILL.md",
+      "description": "Harden TLS/config surfaces with secure defaults\u2014defensive only. Use when reviewing server/TLS/config."
+    },
+    {
+      "id": "lethe-ttl",
+      "kind": "skill",
+      "mythic": "Lethe Ttl",
+      "plain": "lethe-ttl",
+      "path": "skills/lethe-ttl/SKILL.md",
+      "description": "Declare and enforce retention/TTL policies as code. Use when storing personal or secret-adjacent data."
+    },
+    {
+      "id": "sibyl-eval",
+      "kind": "skill",
+      "mythic": "Sibyl Eval",
+      "plain": "sibyl-eval",
+      "path": "skills/sibyl-eval/SKILL.md",
+      "description": "Hillclimb ranking/relevance with pinned eval sets. Use when changing search or recommendation ranking."
+    },
+    {
+      "id": "twin-token-sync",
+      "kind": "skill",
+      "mythic": "Twin Token Sync",
+      "plain": "twin-token-sync",
+      "path": "skills/twin-token-sync/SKILL.md",
+      "description": "Keep cross-platform design tokens synchronized. Use when mobile/web brand tokens diverge."
+    },
+    {
+      "id": "styx-ferry-skill",
+      "kind": "skill",
+      "mythic": "Styx Ferry Skill",
+      "plain": "styx-ferry-skill",
+      "path": "skills/styx-ferry-skill/SKILL.md",
+      "description": "Redact and ferry data across environments safely. Use when exporting samples or seeding non-prod."
+    },
+    {
+      "id": "icarus-budget",
+      "kind": "skill",
+      "mythic": "Icarus Budget",
+      "plain": "icarus-budget",
+      "path": "skills/icarus-budget/SKILL.md",
+      "description": "Apply complexity/size ceilings and split when wings melt. Use when files/functions grow past budgets."
+    },
+    {
+      "id": "ariadne-escape",
+      "kind": "skill",
+      "mythic": "Ariadne Escape",
+      "plain": "ariadne-escape",
+      "path": "skills/ariadne-escape/SKILL.md",
+      "description": "Require a runnable escape/revert path for experiments. Use before risky refactors or migrations."
+    },
+    {
+      "id": "hydra-siblings",
+      "kind": "skill",
+      "mythic": "Hydra Siblings",
+      "plain": "hydra-siblings",
+      "path": "skills/hydra-siblings/SKILL.md",
+      "description": "Fix one bug and assert sibling variants cannot regrow. Use when patching recurring defect classes."
+    },
+    {
+      "id": "chimera-facade",
+      "kind": "skill",
+      "mythic": "Chimera Facade",
+      "plain": "chimera-facade",
+      "path": "skills/chimera-facade/SKILL.md",
+      "description": "Compose APIs behind clear facades without monster contracts. Use when aggregating multiple backends."
+    },
+    {
+      "id": "pegasus-preview",
+      "kind": "skill",
+      "mythic": "Pegasus Preview",
+      "plain": "pegasus-preview",
+      "path": "skills/pegasus-preview/SKILL.md",
+      "description": "Stand up and tear down ephemeral previews cleanly. Use when sharing draft deploys."
+    },
+    {
+      "id": "hoard-gate",
+      "kind": "addon",
+      "mythic": "Hoard Gate",
+      "plain": "Hard Budget Gate",
+      "path": "addons/hoard-gate/ADDON.md",
+      "parent_cores": [
+        "dragon-ledger",
+        "candle-budget"
+      ],
+      "essence": "Slam the gate when the dragon's coins are spent."
+    },
+    {
+      "id": "janus-coin",
+      "kind": "addon",
+      "mythic": "Janus Coin",
+      "plain": "Route Decision Coin",
+      "path": "addons/janus-coin/ADDON.md",
+      "parent_cores": [
+        "janus-router",
+        "quintessence-engine"
+      ],
+      "essence": "Flip the coin with policy, not impulse\u2014then stick the face."
+    },
+    {
+      "id": "glamour-veil",
+      "kind": "addon",
+      "mythic": "Glamour Veil",
+      "plain": "Brand Surface Veil Check",
+      "path": "addons/glamour-veil/ADDON.md",
+      "parent_cores": [
+        "glamour-diff",
+        "twin-tokens"
+      ],
+      "essence": "Lift the veil: tokens and hierarchy still match the hall."
+    },
+    {
+      "id": "mummy-wrap",
+      "kind": "addon",
+      "mythic": "Mummy Wrap",
+      "plain": "Fixture Hash Wrap",
+      "path": "addons/mummy-wrap/ADDON.md",
+      "parent_cores": [
+        "mummy-archive",
+        "ouroboros-refiner"
+      ],
+      "essence": "Wrap goldens with hashes so rot cannot hide."
+    },
+    {
+      "id": "shadow-glass",
+      "kind": "addon",
+      "mythic": "Shadow Glass",
+      "plain": "Observe-Only Twin Glass",
+      "path": "addons/shadow-glass/ADDON.md",
+      "parent_cores": [
+        "shadow-twin",
+        "scrying-mirror"
+      ],
+      "essence": "Watch the twin through glass; do not let it touch the living stores."
+    },
+    {
+      "id": "ferry-coin",
+      "kind": "addon",
+      "mythic": "Ferry Coin",
+      "plain": "Redaction Coin for Styx",
+      "path": "addons/ferry-coin/ADDON.md",
+      "parent_cores": [
+        "styx-ferry",
+        "obsidian-vault"
+      ],
+      "essence": "Pay the redaction coin before the ferry leaves the shore."
+    },
+    {
+      "id": "wax-budget",
+      "kind": "addon",
+      "mythic": "Wax Budget",
+      "plain": "Icarus Size/Complexity Wax",
+      "path": "addons/wax-budget/ADDON.md",
+      "parent_cores": [
+        "icarus-ceiling",
+        "quintessence-engine"
+      ],
+      "essence": "Measure wax (size/complexity); split before the sun."
+    },
+    {
+      "id": "thread-spool",
+      "kind": "addon",
+      "mythic": "Thread Spool",
+      "plain": "Escape-Path Spool",
+      "path": "addons/thread-spool/ADDON.md",
+      "parent_cores": [
+        "ariadne-thread",
+        "prometheus-kernel"
+      ],
+      "essence": "Spool the escape thread beside every maze experiment."
+    },
+    {
+      "id": "dragon-budget",
+      "kind": "command",
+      "mythic": "Dragon Budget",
+      "plain": "dragon-budget",
+      "path": "commands/dragon-budget.md"
+    },
+    {
+      "id": "janus",
+      "kind": "command",
+      "mythic": "Janus",
+      "plain": "janus",
+      "path": "commands/janus.md"
+    },
+    {
+      "id": "ops-oracle",
+      "kind": "plugin",
+      "mythic": "Ops Oracle",
+      "plain": "Budget/route/complexity/redaction ops pack",
+      "path": "plugins/ops-oracle"
+    },
+    {
+      "id": "oracle-of-ops",
+      "kind": "agent",
+      "mythic": "Oracle Of Ops",
+      "plain": "oracle-of-ops",
+      "path": "agents/oracle-of-ops.md"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "mythotech-lab",
+  "version": "0.1.0",
+  "description": "Mythotech invention lab — collide ancient patterns with futuristic agent systems.",
+  "author": {"name": "Maven Dex Corps"},
+  "keywords": ["invention", "skills", "sigils", "mythotech"],
+  "license": "MIT"
+}

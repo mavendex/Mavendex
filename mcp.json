@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mavendex-forge": {
+      "command": "python3",
+      "args": ["${CURSOR_PLUGIN_ROOT}/tools/forge-mcp/server.py"],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

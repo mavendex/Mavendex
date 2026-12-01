@@ -1,0 +1,9 @@
+{
+  "hooks": {
+    "afterFileEdit": [
+      {
+        "command": "./scripts/hint_validate.sh"
+      }
+    ]
+  }
+}

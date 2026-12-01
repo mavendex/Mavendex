@@ -1,0 +1,8 @@
+{
+  "name": "brand-hall",
+  "version": "0.1.0",
+  "description": "Magickqal × Felon Luv brand hall pack — voice skills, dressing lint, concierge agent.",
+  "author": {"name": "Maven Dex Corps"},
+  "keywords": ["magickqal", "felon-luv", "brand", "dressing-kit"],
+  "license": "MIT"
+}

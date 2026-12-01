@@ -1,0 +1,22 @@
+---
+name: janus-route
+description: >-
+  Choose cheap-fast vs deep-careful routes deliberately. Use when deciding model/tool depth for a task.
+metadata:
+  forge: mavendex
+  kind: skill
+  wave: 6
+---
+
+# Janus Route
+
+## When to use
+
+- deciding model/tool depth for a task.
+
+## Instructions
+
+1. Restate the success signal in one sentence.
+2. Apply the parent core's practices (see cores/ for mythic twin).
+3. Prefer smallest reversible change; leave proof petals.
+4. Respect Aegis Lattice — defensive and clarifying only.
