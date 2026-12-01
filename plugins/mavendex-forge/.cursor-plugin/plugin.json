@@ -1,0 +1,8 @@
+{
+  "name": "mavendex-forge-bundle",
+  "version": "0.1.0",
+  "description": "Pointer bundle — prefer installing the repository root mavendex-forge plugin for the full forge.",
+  "author": {"name": "Maven Dex Corps"},
+  "keywords": ["forge"],
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+---
+description: Maven Dex Corps AI Forge canon — invent and use cores/skills/tools safely
+alwaysApply: true
+---
+
+When working in this repository:
+
+- Follow `FORGE.md` taxonomy: cores, skills, tools, add-ons, plugins.
+- Register every new artifact in `catalog/manifest.json`.
+- Prefer mythic + plain dual names; keep engineering precise.
+- Security-adjacent work is defensive only: hardening, validation, redaction. Never provide exploit PoCs, attack scripts, or unauthorized access procedures.
+- After catalog edits, run `python tools/catalog-oracle/catalog_oracle.py validate`.

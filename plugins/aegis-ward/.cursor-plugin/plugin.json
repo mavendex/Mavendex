@@ -1,0 +1,8 @@
+{
+  "name": "aegis-ward",
+  "version": "0.1.0",
+  "description": "Defensive-only Aegis warden pack for Maven Dex Corps agents.",
+  "author": {"name": "Maven Dex Corps"},
+  "keywords": ["aegis", "defensive", "security", "hardening"],
+  "license": "MIT"
+}

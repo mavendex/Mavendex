@@ -1,0 +1,20 @@
+{
+  "name": "mavendex-forge",
+  "version": "0.1.0",
+  "description": "Maven Dex Corps AI Forge — cores, skills, tools, add-ons, and plugins colliding ancient magic with futuristic agent systems.",
+  "author": {
+    "name": "Maven Dex Corps",
+    "email": "mavendex@gmail.com"
+  },
+  "repository": "https://github.com/mavendex/Mavendex",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "agents",
+    "forge",
+    "mythotech",
+    "aegis",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
+}
